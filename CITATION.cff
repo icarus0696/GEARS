@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use GEARS or its data, please cite the paper below."
+title: "GEARS: Grammar-based Evolutionary Admissible Regression for Symbolic potentials"
+type: software
+authors:
+  - family-names: Califano
+    given-names: Federico
+    affiliation: "Sapienza University of Rome"
+  - family-names: Ciambella
+    given-names: Jacopo
+    affiliation: "Sapienza University of Rome"
+license: MIT
+repository-code: "https://github.com/icarus0696/GEARS"
+preferred-citation:
+  type: article
+  title: "Discovering Thermodynamically Admissible Dissipation Potentials via Grammar-Based Symbolic Regression"
+  authors:
+    - family-names: Califano
+      given-names: Federico
+    - family-names: Ciambella
+      given-names: Jacopo
+  journal: "arXiv preprint arXiv:2605.31532"
+  year: 2026
+  url: "https://arxiv.org/abs/2605.31532"
+  identifiers:
+    - type: doi
+      value: "10.48550/arXiv.2605.31532"

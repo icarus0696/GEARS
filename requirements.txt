@@ -1,0 +1,9 @@
+# Minimum versions. The exact environment of the published runs (Python
+# 3.10.19, numpy 1.26.4, scipy 1.15.3, sympy 1.14.0, matplotlib 3.7.5,
+# pandas 2.3.3) is in requirements-paper.txt. The code also runs with
+# Python 3.12, numpy 2.5, sympy 1.14, scipy 1.18.
+numpy>=1.24
+sympy>=1.12
+scipy>=1.10
+matplotlib>=3.5
+pandas>=2.0

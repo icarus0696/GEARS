@@ -1,0 +1,90 @@
+{
+  "summary": {
+    "num_unique_structures": 1,
+    "most_common_type": "power_law"
+  },
+  "equivalence_groups": [
+    {
+      "group_id": 0,
+      "canonical_form": "0.31613387049*Max(0, Abs(A) - 2.49518041013)**3",
+      "run_ids": [
+        "E1_30.0_m0.000_ou0.000_trial02_traineuler"
+      ]
+    },
+    {
+      "group_id": 1,
+      "canonical_form": "0.316128008914*Max(0, Abs(A) - 2.49516026459)**3",
+      "run_ids": [
+        "E1_30.0_m0.000_ou0.000_trial01_traineuler"
+      ]
+    },
+    {
+      "group_id": 2,
+      "canonical_form": "0.316137980571*Max(0, Abs(A) - 2.49517650928)**3",
+      "run_ids": [
+        "E1_30.0_m0.000_ou0.000_trial03_traineuler"
+      ]
+    },
+    {
+      "group_id": 3,
+      "canonical_form": "3.29587027673*Max(0, Abs(A) - 3.31384350594)**2",
+      "run_ids": [
+        "E1_30.0_m0.000_ou0.000_trial04_traineuler"
+      ]
+    },
+    {
+      "group_id": 4,
+      "canonical_form": "0.316121503111*Max(0, Abs(A) - 2.49515364142)**3",
+      "run_ids": [
+        "E1_30.0_m0.000_ou0.000_trial05_traineuler"
+      ]
+    }
+  ],
+  "structure_classification": [
+    {
+      "primitive_type": "power_law",
+      "num_terms": 1,
+      "has_abs": true,
+      "has_hyperbolic": false,
+      "has_exponential": false,
+      "string_repr": "0.31613387049*Max(0, Abs(A) - 2.49518041013)**3",
+      "run_id": "E1_30.0_m0.000_ou0.000_trial02_traineuler"
+    },
+    {
+      "primitive_type": "power_law",
+      "num_terms": 1,
+      "has_abs": true,
+      "has_hyperbolic": false,
+      "has_exponential": false,
+      "string_repr": "0.316128008914*Max(0, Abs(A) - 2.49516026459)**3",
+      "run_id": "E1_30.0_m0.000_ou0.000_trial01_traineuler"
+    },
+    {
+      "primitive_type": "power_law",
+      "num_terms": 1,
+      "has_abs": true,
+      "has_hyperbolic": false,
+      "has_exponential": false,
+      "string_repr": "0.316137980571*Max(0, Abs(A) - 2.49517650928)**3",
+      "run_id": "E1_30.0_m0.000_ou0.000_trial03_traineuler"
+    },
+    {
+      "primitive_type": "power_law",
+      "num_terms": 1,
+      "has_abs": true,
+      "has_hyperbolic": false,
+      "has_exponential": false,
+      "string_repr": "3.29587027673*Max(0, Abs(A) - 3.31384350594)**2",
+      "run_id": "E1_30.0_m0.000_ou0.000_trial04_traineuler"
+    },
+    {
+      "primitive_type": "power_law",
+      "num_terms": 1,
+      "has_abs": true,
+      "has_hyperbolic": false,
+      "has_exponential": false,
+      "string_repr": "0.316121503111*Max(0, Abs(A) - 2.49515364142)**3",
+      "run_id": "E1_30.0_m0.000_ou0.000_trial05_traineuler"
+    }
+  ]
+}

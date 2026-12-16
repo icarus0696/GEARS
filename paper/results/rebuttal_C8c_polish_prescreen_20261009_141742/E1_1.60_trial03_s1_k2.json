@@ -1,0 +1,17 @@
+{
+ "expr_in": "log(cosh(0.373762587436069*A))",
+ "structure": "log(cosh(A*c))",
+ "start": 2,
+ "f_init": 0.13112125461293203,
+ "f_best": 0.13069565782603282,
+ "n_eval": 35,
+ "rounds": 2,
+ "wall_s": 90.2,
+ "E1": 1.6,
+ "Einf": 1.2,
+ "phi": "log(cosh(0.356012311476*A))",
+ "tag": "E1_1.60_trial03",
+ "arm": "G1=1.6",
+ "s_idx": 1,
+ "reported": 0.1304691387268255
+}

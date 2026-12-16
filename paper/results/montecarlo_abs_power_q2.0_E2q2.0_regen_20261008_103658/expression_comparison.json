@@ -1,0 +1,72 @@
+{
+  "summary": {
+    "num_unique_structures": 1,
+    "most_common_type": "quadratic"
+  },
+  "equivalence_groups": [
+    {
+      "group_id": 0,
+      "canonical_form": "1.00028341538*A**2",
+      "run_ids": [
+        "E1_30.0_m0.000_ou0.000_trial03_traineuler",
+        "E1_30.0_m0.000_ou0.000_trial04_traineuler",
+        "E1_30.0_m0.000_ou0.000_trial01_traineuler",
+        "E1_30.0_m0.000_ou0.000_trial02_traineuler"
+      ]
+    },
+    {
+      "group_id": 1,
+      "canonical_form": "1.00028341548*A**2",
+      "run_ids": [
+        "E1_30.0_m0.000_ou0.000_trial05_traineuler"
+      ]
+    }
+  ],
+  "structure_classification": [
+    {
+      "primitive_type": "quadratic",
+      "num_terms": 1,
+      "has_abs": false,
+      "has_hyperbolic": false,
+      "has_exponential": false,
+      "string_repr": "1.00028341538*A**2",
+      "run_id": "E1_30.0_m0.000_ou0.000_trial03_traineuler"
+    },
+    {
+      "primitive_type": "quadratic",
+      "num_terms": 1,
+      "has_abs": false,
+      "has_hyperbolic": false,
+      "has_exponential": false,
+      "string_repr": "1.00028341538*A**2",
+      "run_id": "E1_30.0_m0.000_ou0.000_trial04_traineuler"
+    },
+    {
+      "primitive_type": "quadratic",
+      "num_terms": 1,
+      "has_abs": false,
+      "has_hyperbolic": false,
+      "has_exponential": false,
+      "string_repr": "1.00028341538*A**2",
+      "run_id": "E1_30.0_m0.000_ou0.000_trial01_traineuler"
+    },
+    {
+      "primitive_type": "quadratic",
+      "num_terms": 1,
+      "has_abs": false,
+      "has_hyperbolic": false,
+      "has_exponential": false,
+      "string_repr": "1.00028341538*A**2",
+      "run_id": "E1_30.0_m0.000_ou0.000_trial02_traineuler"
+    },
+    {
+      "primitive_type": "quadratic",
+      "num_terms": 1,
+      "has_abs": false,
+      "has_hyperbolic": false,
+      "has_exponential": false,
+      "string_repr": "1.00028341548*A**2",
+      "run_id": "E1_30.0_m0.000_ou0.000_trial05_traineuler"
+    }
+  ]
+}

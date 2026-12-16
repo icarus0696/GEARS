@@ -1,0 +1,17 @@
+{
+ "expr_in": "cosh(cosh(3.0237606405402*A) - 1) - 1",
+ "structure": "cosh(cosh(A*c) - 1) - 1",
+ "start": 0,
+ "f_init": 0.2703847115075933,
+ "f_best": 0.26803764364215776,
+ "n_eval": 29,
+ "rounds": 2,
+ "wall_s": 79.1,
+ "E1": 2.4,
+ "Einf": 1.2,
+ "phi": "cosh(cosh(3.36058994119*A) - 1) - 1",
+ "tag": "E1_2.40_trial09",
+ "arm": "G1=2.4",
+ "s_idx": 1,
+ "reported": 0.2643581332429782
+}

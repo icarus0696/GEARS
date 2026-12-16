@@ -1,0 +1,90 @@
+{
+  "summary": {
+    "num_unique_structures": 2,
+    "most_common_type": "hyperbolic"
+  },
+  "equivalence_groups": [
+    {
+      "group_id": 0,
+      "canonical_form": "0.11280449162*exp(1.94979670752*A**2) - 0.11280449162",
+      "run_ids": [
+        "E1_30.0_m0.000_ou0.000_trial02_traineuler"
+      ]
+    },
+    {
+      "group_id": 1,
+      "canonical_form": "0.0276590669585*cosh(3.91851642715*A) - 0.0276590669585",
+      "run_ids": [
+        "E1_30.0_m0.000_ou0.000_trial01_traineuler"
+      ]
+    },
+    {
+      "group_id": 2,
+      "canonical_form": "0.0553182496788*sinh(1.95925707437*A)**2",
+      "run_ids": [
+        "E1_30.0_m0.000_ou0.000_trial04_traineuler"
+      ]
+    },
+    {
+      "group_id": 3,
+      "canonical_form": "0.0553184103117*sinh(1.95925556848*A)**2",
+      "run_ids": [
+        "E1_30.0_m0.000_ou0.000_trial03_traineuler"
+      ]
+    },
+    {
+      "group_id": 4,
+      "canonical_form": "0.0553184591348*sinh(1.95925501743*A)**2",
+      "run_ids": [
+        "E1_30.0_m0.000_ou0.000_trial05_traineuler"
+      ]
+    }
+  ],
+  "structure_classification": [
+    {
+      "primitive_type": "exponential",
+      "num_terms": 2,
+      "has_abs": false,
+      "has_hyperbolic": false,
+      "has_exponential": true,
+      "string_repr": "0.11280449162*exp(1.94979670752*A**2) - 0.11280449162",
+      "run_id": "E1_30.0_m0.000_ou0.000_trial02_traineuler"
+    },
+    {
+      "primitive_type": "hyperbolic",
+      "num_terms": 2,
+      "has_abs": false,
+      "has_hyperbolic": true,
+      "has_exponential": false,
+      "string_repr": "0.0276590669585*cosh(3.91851642715*A) - 0.0276590669585",
+      "run_id": "E1_30.0_m0.000_ou0.000_trial01_traineuler"
+    },
+    {
+      "primitive_type": "hyperbolic",
+      "num_terms": 1,
+      "has_abs": false,
+      "has_hyperbolic": true,
+      "has_exponential": false,
+      "string_repr": "0.0553182496788*sinh(1.95925707437*A)**2",
+      "run_id": "E1_30.0_m0.000_ou0.000_trial04_traineuler"
+    },
+    {
+      "primitive_type": "hyperbolic",
+      "num_terms": 1,
+      "has_abs": false,
+      "has_hyperbolic": true,
+      "has_exponential": false,
+      "string_repr": "0.0553184103117*sinh(1.95925556848*A)**2",
+      "run_id": "E1_30.0_m0.000_ou0.000_trial03_traineuler"
+    },
+    {
+      "primitive_type": "hyperbolic",
+      "num_terms": 1,
+      "has_abs": false,
+      "has_hyperbolic": true,
+      "has_exponential": false,
+      "string_repr": "0.0553184591348*sinh(1.95925501743*A)**2",
+      "run_id": "E1_30.0_m0.000_ou0.000_trial05_traineuler"
+    }
+  ]
+}

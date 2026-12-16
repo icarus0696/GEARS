@@ -1,0 +1,78 @@
+{
+ "run_id": "E1_30.0_m0.000_ou0.000_trial04_traineuler",
+ "timestamp": "C8a_q1.0_polish_20261008_103658",
+ "search_best": {
+  "expr": "1.0*Max(0, Abs(A) - 2.50001077783525)",
+  "fitness": 0.10303111067774581,
+  "fitness_reported_by_search": 0.11077234812298418,
+  "E1": 30.0,
+  "Einf": 0.0
+ },
+ "polished": true,
+ "best": {
+  "expr_in": "1.0*Max(0, Abs(A) - 2.50001077783525)",
+  "structure": "c*Max(0, c + Abs(A))",
+  "start": 0,
+  "f_init": 0.023031110677745815,
+  "f_best": 0.020638599689058446,
+  "n_eval": 152,
+  "rounds": 2,
+  "wall_s": 682.9,
+  "E1": 30.0,
+  "Einf": 0.0,
+  "phi": "1.03028322383*Max(0, Abs(A) - 2.49734985403)",
+  "nodes": 8,
+  "fitness": 0.10063859968905844,
+  "fitness_init": 0.10303111067774581
+ },
+ "records": [
+  {
+   "expr_in": "1.0*Max(0, Abs(A) - 2.50001077783525)",
+   "structure": "c*Max(0, c + Abs(A))",
+   "start": 0,
+   "f_init": 0.023031110677745815,
+   "f_best": 0.020638599689058446,
+   "n_eval": 152,
+   "rounds": 2,
+   "wall_s": 682.9,
+   "E1": 30.0,
+   "Einf": 0.0,
+   "phi": "1.03028322383*Max(0, Abs(A) - 2.49734985403)",
+   "nodes": 8,
+   "fitness": 0.10063859968905844,
+   "fitness_init": 0.10303111067774581
+  },
+  {
+   "expr_in": "1.0*Max(0, Abs(A) - 2.50001077783525)",
+   "structure": "c*Max(0, c + Abs(A))",
+   "start": 1,
+   "f_init": 0.02973149554644658,
+   "f_best": 0.021470226128121005,
+   "n_eval": 146,
+   "rounds": 2,
+   "wall_s": 621.3,
+   "E1": 30.0,
+   "Einf": 0.0,
+   "phi": "1.13175986884*Max(0, Abs(A) - 2.51136745617)",
+   "nodes": 8,
+   "fitness": 0.10147022612812101,
+   "fitness_init": 0.10973149554644658
+  },
+  {
+   "expr_in": "1.0*Max(0, Abs(A) - 2.50001077783525)",
+   "structure": "c*Max(0, c + Abs(A))",
+   "start": 2,
+   "f_init": 0.10950437373832128,
+   "f_best": 0.020671845183058816,
+   "n_eval": 313,
+   "rounds": 4,
+   "wall_s": 2026.7,
+   "E1": 30.0,
+   "Einf": 0.0,
+   "phi": "1.04062954357*Max(0, Abs(A) - 2.50230218262)",
+   "nodes": 8,
+   "fitness": 0.10067184518305881,
+   "fitness_init": 0.1895043737383213
+  }
+ ]
+}

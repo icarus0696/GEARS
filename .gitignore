@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv*/
+*.egg-info/
+
+# Outputs written by the benchmark scripts (regenerated, not versioned)
+/results/
+/logs/
+/data/benchmarks/
+/paper/figures/pdf/
+*.pid
+
+# OS
+.DS_Store

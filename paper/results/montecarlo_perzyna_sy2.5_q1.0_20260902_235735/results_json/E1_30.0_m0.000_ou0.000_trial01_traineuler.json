@@ -1,0 +1,2521 @@
+{
+  "run_id": "E1_30.0_m0.000_ou0.000_trial01_traineuler",
+  "config": {
+    "E_inf": 0.0,
+    "E1": 30.0,
+    "meas_noise": 0.0,
+    "S": 12,
+    "dma": false,
+    "eta": 1.0,
+    "sigma_y": 2.5,
+    "beta": 50.0,
+    "q": 1.0
+  },
+  "dataset_path": "data/benchmarks/benchmark_perzyna_sy2.5_q1.0_montecarlo_20260902_235735/perzyna_sy2.5_q1.0_E1_30.0_m0.000_ou0.000_trial01_traineuler_20260902_235735/perzyna_sy2.5_q1.0_E1_30.0_m0.000_ou0.000_trial01_traineuler_20260902_235735.npz",
+  "dataset_meta": {
+    "phi_kind": "perzyna",
+    "phi_params": {
+      "eta": 1.0,
+      "sigma_y": 2.5,
+      "beta": 50.0,
+      "q": 1.0
+    },
+    "E_inf": 0.0,
+    "E1": 30.0,
+    "T": 0.0,
+    "time_points": null,
+    "samples": 12,
+    "sinusoid": {
+      "freqs_hz": [
+        0.03,
+        0.15000000000000002,
+        0.3,
+        0.6000000000000001,
+        1.5,
+        3.0,
+        6.0,
+        15.0,
+        60.0,
+        75.0,
+        300.0
+      ],
+      "cycles": 4,
+      "ppc": 64,
+      "amps": [
+        0.041666666666666664,
+        0.16666666666666666,
+        0.8333333333333334
+      ],
+      "phase": 0.0,
+      "waveform": "triangle",
+      "samples_list": [
+        [
+          0.041666666666666664,
+          0.6000000000000001
+        ],
+        [
+          0.041666666666666664,
+          6.0
+        ],
+        [
+          0.041666666666666664,
+          60.0
+        ],
+        [
+          0.041666666666666664,
+          300.0
+        ],
+        [
+          0.16666666666666666,
+          0.15000000000000002
+        ],
+        [
+          0.16666666666666666,
+          1.5
+        ],
+        [
+          0.16666666666666666,
+          15.0
+        ],
+        [
+          0.16666666666666666,
+          75.0
+        ],
+        [
+          0.8333333333333334,
+          0.03
+        ],
+        [
+          0.8333333333333334,
+          0.3
+        ],
+        [
+          0.8333333333333334,
+          3.0
+        ],
+        [
+          0.8333333333333334,
+          15.0
+        ]
+      ]
+    },
+    "noise": {
+      "ou_sigma": 0.0,
+      "meas_stress_std": 0.0
+    },
+    "integrator": "rk4",
+    "offset": 0.0,
+    "seed": 393747394,
+    "run_id": "E1_30.0_m0.000_ou0.000_trial01_traineuler",
+    "source": "synthetic_hysteresis"
+  },
+  "train_config": {
+    "T": 0.0,
+    "num_time_points": 0,
+    "num_samples": 12,
+    "E_inf": 0.0,
+    "E1": 30.0,
+    "eta_true": 1.0,
+    "meas_stress_std": 0.0,
+    "ou_sigma": 0.0,
+    "ou_rate": 1.0,
+    "use_process_noise": true,
+    "train_fraction": 0.7,
+    "population_size": 75,
+    "generations": 5,
+    "parsimony_coefficient": 0.01,
+    "random_state": 393747394,
+    "smooth_win": 5,
+    "verbose": true,
+    "log_every": 5,
+    "gp_max_depth": 3,
+    "gp_max_nodes": 12,
+    "gp_tournament_fraction": 0.05,
+    "gp_elite_fraction": 0.1,
+    "gp_cx_rate": 0.8,
+    "gp_mut_rate": 0.5,
+    "gp_tune_constants": true,
+    "gp_tune_maxiter": 120,
+    "gp_tune_l2": 1e-06,
+    "gp_tune_bound_abs": 5.0,
+    "gp_tune_exponents": true,
+    "debug_fix_expr": null,
+    "adaptive_substep": false,
+    "adaptive_substep_divisor_euler": 4.0,
+    "adaptive_substep_divisor_rk4": 2.0,
+    "adaptive_substep_max": 200,
+    "macaulay_k_bound": null,
+    "gp_tune_E1": false,
+    "gp_tune_E1_min_factor": 0.5,
+    "gp_tune_E1_max_factor": 2.0,
+    "gp_tune_Einf": false,
+    "gp_tune_Einf_min_factor": 0.5,
+    "gp_tune_Einf_max_factor": 2.0,
+    "gp_inner_sum_prob": 0.05,
+    "gp_allow_composition": true,
+    "gp_exclude_primitives": [],
+    "gp_macaulay_p_set": [
+      1.0,
+      2.0,
+      3.0
+    ],
+    "gp_tune_macaulay_p": false,
+    "gp_tune_method": "neldermead_selective",
+    "gp_tune_n_restarts": 3,
+    "gp_tune_bh_niter": 10,
+    "gp_tune_bh_temperature": 1.0,
+    "gp_tune_bh_stepsize": 0.5,
+    "data_integrator": "rk4",
+    "training_integrator": "euler",
+    "fitness_timeout": 7200.0,
+    "plotting_integrator": "euler",
+    "dma_mode": true,
+    "dma_use_last_cycles": 2,
+    "dma_burn_in_cycles": 4,
+    "dma_ppc": 256,
+    "dma_ppc_euler": 128,
+    "dma_ppc_rk4": 64,
+    "dma_dt_max_tau_divisor_euler": 4.0,
+    "dma_dt_max_tau_divisor_rk4": 2.0,
+    "dma_adaptive": true,
+    "dma_adaptive_min_cycles": 4,
+    "dma_adaptive_max_cycles": 15,
+    "dma_adaptive_tol": 0.05,
+    "plots_dir": "results/montecarlo_perzyna_sy2.5_q1.0_20260902_235735/perzyna_sy2.5_q1.0_E1_30.0_m0.000_ou0.000_trial01_traineuler_20260902_235735"
+  },
+  "results": {
+    "config": {
+      "T": 0.0,
+      "num_time_points": 0,
+      "num_samples": 12,
+      "E_inf": 0.0,
+      "E1": 30.0,
+      "eta_true": 1.0,
+      "meas_stress_std": 0.0,
+      "ou_sigma": 0.0,
+      "ou_rate": 1.0,
+      "use_process_noise": true,
+      "train_fraction": 0.7,
+      "population_size": 75,
+      "generations": 5,
+      "parsimony_coefficient": 0.01,
+      "random_state": 393747394,
+      "smooth_win": 5,
+      "verbose": true,
+      "log_every": 5,
+      "gp_max_depth": 3,
+      "gp_max_nodes": 12,
+      "gp_tournament_fraction": 0.05,
+      "gp_elite_fraction": 0.1,
+      "gp_cx_rate": 0.8,
+      "gp_mut_rate": 0.5,
+      "gp_tune_constants": true,
+      "gp_tune_maxiter": 120,
+      "gp_tune_l2": 1e-06,
+      "gp_tune_bound_abs": 5.0,
+      "gp_tune_exponents": true,
+      "debug_fix_expr": null,
+      "adaptive_substep": false,
+      "adaptive_substep_divisor_euler": 4.0,
+      "adaptive_substep_divisor_rk4": 2.0,
+      "adaptive_substep_max": 200,
+      "macaulay_k_bound": null,
+      "gp_tune_E1": false,
+      "gp_tune_E1_min_factor": 0.5,
+      "gp_tune_E1_max_factor": 2.0,
+      "gp_tune_Einf": false,
+      "gp_tune_Einf_min_factor": 0.5,
+      "gp_tune_Einf_max_factor": 2.0,
+      "gp_inner_sum_prob": 0.05,
+      "gp_allow_composition": true,
+      "gp_exclude_primitives": [],
+      "gp_macaulay_p_set": [
+        1.0,
+        2.0,
+        3.0
+      ],
+      "gp_tune_macaulay_p": false,
+      "gp_tune_method": "neldermead_selective",
+      "gp_tune_n_restarts": 3,
+      "gp_tune_bh_niter": 10,
+      "gp_tune_bh_temperature": 1.0,
+      "gp_tune_bh_stepsize": 0.5,
+      "data_integrator": "rk4",
+      "training_integrator": "euler",
+      "fitness_timeout": 7200.0,
+      "plotting_integrator": "euler",
+      "dma_mode": true,
+      "dma_use_last_cycles": 2,
+      "dma_burn_in_cycles": 4,
+      "dma_ppc": 256,
+      "dma_ppc_euler": 128,
+      "dma_ppc_rk4": 64,
+      "dma_dt_max_tau_divisor_euler": 4.0,
+      "dma_dt_max_tau_divisor_rk4": 2.0,
+      "dma_adaptive": true,
+      "dma_adaptive_min_cycles": 4,
+      "dma_adaptive_max_cycles": 15,
+      "dma_adaptive_tol": 0.05,
+      "save_path": null,
+      "dataset_path": "data/benchmarks/benchmark_perzyna_sy2.5_q1.0_montecarlo_20260902_235735/perzyna_sy2.5_q1.0_E1_30.0_m0.000_ou0.000_trial01_traineuler_20260902_235735/perzyna_sy2.5_q1.0_E1_30.0_m0.000_ou0.000_trial01_traineuler_20260902_235735.npz",
+      "plots_dir": "results/montecarlo_perzyna_sy2.5_q1.0_20260902_235735/perzyna_sy2.5_q1.0_E1_30.0_m0.000_ou0.000_trial01_traineuler_20260902_235735"
+    },
+    "expression": "phi_star(A) = 1.0*Max(0, Abs(A) - 2.50002438529566)",
+    "E1_best": 30.0,
+    "E1_pop_final": 30.0,
+    "Einf_best": 0.0,
+    "Einf_pop_final": 0.0,
+    "train_nrmse": 0.030772348122984187,
+    "test_nrmse": 0.03292542905636177,
+    "dma_last_cycles_nrmse": null,
+    "dma_moduli_rel_err": null,
+    "dma_Gp_rel_err": null,
+    "dma_Gpp_rel_err": null,
+    "top5_expressions": [
+      "1.0*Max(0, Abs(A) - 2.50002438529566)",
+      "1.0*Max(0, Abs(A) - 2.50002438529566)",
+      "1.0*Max(0, Abs(A) - 2.50002438529566)",
+      "1.0*Max(0, Abs(A) - 2.50002438529566)",
+      "1.0*Max(0, Abs(A) - 2.50002438529566)"
+    ],
+    "dataset_meta": {
+      "phi_kind": "perzyna",
+      "phi_params": {
+        "eta": 1.0,
+        "sigma_y": 2.5,
+        "beta": 50.0,
+        "q": 1.0
+      },
+      "E_inf": 0.0,
+      "E1": 30.0,
+      "T": 0.0,
+      "time_points": null,
+      "samples": 12,
+      "sinusoid": {
+        "freqs_hz": [
+          0.03,
+          0.15000000000000002,
+          0.3,
+          0.6000000000000001,
+          1.5,
+          3.0,
+          6.0,
+          15.0,
+          60.0,
+          75.0,
+          300.0
+        ],
+        "cycles": 4,
+        "ppc": 64,
+        "amps": [
+          0.041666666666666664,
+          0.16666666666666666,
+          0.8333333333333334
+        ],
+        "phase": 0.0,
+        "waveform": "triangle",
+        "samples_list": [
+          [
+            0.041666666666666664,
+            0.6000000000000001
+          ],
+          [
+            0.041666666666666664,
+            6.0
+          ],
+          [
+            0.041666666666666664,
+            60.0
+          ],
+          [
+            0.041666666666666664,
+            300.0
+          ],
+          [
+            0.16666666666666666,
+            0.15000000000000002
+          ],
+          [
+            0.16666666666666666,
+            1.5
+          ],
+          [
+            0.16666666666666666,
+            15.0
+          ],
+          [
+            0.16666666666666666,
+            75.0
+          ],
+          [
+            0.8333333333333334,
+            0.03
+          ],
+          [
+            0.8333333333333334,
+            0.3
+          ],
+          [
+            0.8333333333333334,
+            3.0
+          ],
+          [
+            0.8333333333333334,
+            15.0
+          ]
+        ]
+      },
+      "noise": {
+        "ou_sigma": 0.0,
+        "meas_stress_std": 0.0
+      },
+      "integrator": "rk4",
+      "offset": 0.0,
+      "seed": 393747394,
+      "run_id": "E1_30.0_m0.000_ou0.000_trial01_traineuler",
+      "source": "synthetic_hysteresis"
+    },
+    "result_info": {
+      "best_overall_expr": "1.0*Max(0, Abs(A) - 2.50002438529566)",
+      "best_overall_fitness": 0.023031110677745815,
+      "best_overall_E1": 30.0,
+      "best_overall_Einf": 0.0,
+      "best_pop_final_expr": "1.0*Max(0, Abs(A) - 2.50002438529566)",
+      "best_pop_final_fitness": 0.10303111067774581,
+      "best_pop_final_E1": 30.0,
+      "best_pop_final_Einf": 0.0,
+      "history": [
+        0.023031110677745815,
+        0.023031110677745815,
+        0.023031110677745815,
+        0.023031110677745815,
+        0.023031110677745815
+      ],
+      "history_best_expr": [
+        "1.0*Max(0, Abs(A) - 2.50020522607081)",
+        "1.0*Max(0, Abs(A) - 2.50002438529566)",
+        "1.0*Max(0, Abs(A) - 2.50002438529566)",
+        "1.0*Max(0, Abs(A) - 2.50002438529566)",
+        "1.0*Max(0, Abs(A) - 2.50002438529566)"
+      ],
+      "initial_population": [
+        {
+          "expression": "0.813051871754368*Abs(A)**1.6781079499374",
+          "fitness": Infinity
+        },
+        {
+          "expression": "0.0941755997658815*sqrt(10.6184617086164*A**2 + 1) - 0.0941755997658815",
+          "fitness": Infinity
+        },
+        {
+          "expression": "0.126980938341169*sqrt(7.87519775065157*A**2 + 1) - 0.126980938341169",
+          "fitness": Infinity
+        },
+        {
+          "expression": "1.0469986809831*exp(0.955111040885962*A**2) - 1.0469986809831",
+          "fitness": Infinity
+        },
+        {
+          "expression": "cosh(0.815661877763055*A) - 1",
+          "fitness": Infinity
+        },
+        {
+          "expression": "2.58641680421822*Abs(A)**1.58777568153893",
+          "fitness": Infinity
+        },
+        {
+          "expression": "cosh(1.19209542528868*A) - 1",
+          "fitness": Infinity
+        },
+        {
+          "expression": "0.444418148705531*Max(0, Abs(A) - 5.55561280222713)**2",
+          "fitness": Infinity
+        },
+        {
+          "expression": "0.168591265921444*Max(0, Abs(A) - 9.53021982563015)**3",
+          "fitness": Infinity
+        },
+        {
+          "expression": "1.36598880404223*sqrt(0.732070421837134*A**2 + 1) - 1.36598880404223",
+          "fitness": Infinity
+        },
+        {
+          "expression": "0.217785407042584*exp(2.14281960919503*Abs(A)) - 0.46667484080737*Abs(A) - 0.217785407042584",
+          "fitness": Infinity
+        },
+        {
+          "expression": "cosh(2.05429601306729*A) - 1",
+          "fitness": Infinity
+        },
+        {
+          "expression": "log(cosh(0.762884760715368*A))",
+          "fitness": Infinity
+        },
+        {
+          "expression": "1.21719946946816*sqrt(0.821558031435011*A**2 + 1) - 1.21719946946816",
+          "fitness": Infinity
+        },
+        {
+          "expression": "0.439307434652953*exp(2.27631021266459*A**2) - 0.439307434652953",
+          "fitness": Infinity
+        },
+        {
+          "expression": "0.471992791628311*Max(0, Abs(A) - 0.992342582265403)",
+          "fitness": Infinity
+        },
+        {
+          "expression": "sinh(0.132326761688975*A)**2",
+          "fitness": Infinity
+        },
+        {
+          "expression": "log(cosh(0.932446071258173*A))",
+          "fitness": Infinity
+        },
+        {
+          "expression": "cosh(log(exp(0.43842633052725*exp(0.824563484642653*exp(1.21276289652018*A**2)) - 1) + 1) - log(2)) - 1",
+          "fitness": Infinity
+        },
+        {
+          "expression": "cosh(0.12654737334229*cosh(0.200951708768096*A) - 0.12654737334229) - 1",
+          "fitness": Infinity
+        },
+        {
+          "expression": "log(cosh(1.08684527242762*A))",
+          "fitness": Infinity
+        },
+        {
+          "expression": "21.0904340551978*sinh(1.8828247655118*A)**2",
+          "fitness": Infinity
+        },
+        {
+          "expression": "0.319275273374014*exp(0.0561938662724432*Max(0, Abs(A) - 22.4750348106935)) - 0.319275273374014",
+          "fitness": Infinity
+        },
+        {
+          "expression": "0.0240568944775243*Max(0, Abs(A) - 20.0059739680526)**1.22401494742526",
+          "fitness": Infinity
+        },
+        {
+          "expression": "930.782642408092*(exp(0.0764374234222089*A**2) - 1)**2.65860511496689",
+          "fitness": Infinity
+        },
+        {
+          "expression": "4.06819913962915*sqrt(0.64396613603243*A**2 + 1) + 0.851263341479028*exp(1.17472461372828*A**2) - 4.91946248110818",
+          "fitness": Infinity
+        },
+        {
+          "expression": "cosh(0.205392480673977*Max(0, Abs(A) - 21.8196089279129)**2) - 1",
+          "fitness": Infinity
+        },
+        {
+          "expression": "0.000632645085077648*sqrt(67.9303648725635*A**2 + 1) - 0.000632645085077648",
+          "fitness": Infinity
+        },
+        {
+          "expression": "0.347618580328283*exp(1.69608849881862*Abs(A)) - 0.589591876070458*Abs(A) - 0.347618580328283",
+          "fitness": Infinity
+        },
+        {
+          "expression": "log(cosh(2.13497907687267*A))",
+          "fitness": Infinity
+        },
+        {
+          "expression": "1.50635947981588*exp(1.42715529986546*A**2) + 0.0861592568882651*Max(0, Abs(A) - 24.9279854887648) - 1.50635947981588",
+          "fitness": Infinity
+        },
+        {
+          "expression": "exp(sinh(0.499456549656797*A)**2) - 1",
+          "fitness": Infinity
+        },
+        {
+          "expression": "cosh(2.51213996394851*A) - 1",
+          "fitness": Infinity
+        },
+        {
+          "expression": "3.29070029361688*Abs(A)**2.70925860895465",
+          "fitness": Infinity
+        },
+        {
+          "expression": "1.20004188217891*sqrt(0.833304249501949*A**2 + 1) - 1.20004188217891",
+          "fitness": Infinity
+        },
+        {
+          "expression": "0.163852716897342*(cosh(0.252227451281094*A) - 1)**2.60952849999372",
+          "fitness": Infinity
+        },
+        {
+          "expression": "cosh(-1.1177648828018*exp(1.19214615245345*Abs(A)) + 1.33253910437975*Abs(A) + 1.1177648828018) + 0.130427788625929*Max(0, Abs(A) - 14.661947388924)**2 - 1",
+          "fitness": Infinity
+        },
+        {
+          "expression": "4.01511357586955*(cosh(2.29764335424376*A) - 1)**2.5458252736801 + 2.38882538509829*exp(0.418615779218561*A**2) + log(exp(cosh(0.856562580573488*A) - 1) + 1) + cosh(log(exp(1.40637832471815*Abs(A)**2.35271242453423) + 1) - log(2)) - 3.38882538509829 - log(2)",
+          "fitness": Infinity
+        },
+        {
+          "expression": "1.6130614904285*exp(0.787362158760672*Abs(A)) - 1.27006357731749*Abs(A) - 1.6130614904285",
+          "fitness": Infinity
+        },
+        {
+          "expression": "log((0.118398936958015*exp(2.13369553496768*exp(0.376336704877815*A**2)) + 1)*cosh(2.67919926764371*A)/2)",
+          "fitness": Infinity
+        },
+        {
+          "expression": "0.450349055498062*exp(0.797732318016576*cosh(3.56783452246138*A)) - 1.0",
+          "fitness": Infinity
+        },
+        {
+          "expression": "(0.651247131936523*exp(0.428866089860498*exp(2.3317301685598*A**2)) - 1)**1.84885116143885",
+          "fitness": Infinity
+        },
+        {
+          "expression": "0.0047536207089353*sqrt(113.572448997571*A**2 + 1) + 0.5*cosh(2.71174036437165*A) + 1.20456318407748*Abs(A)**2.60094640095227 - 0.504753620708935",
+          "fitness": Infinity
+        },
+        {
+          "expression": "log(0.231207887941131*exp(0.771290844813519*sqrt(1.29652777123496*A**2 + 1)) + 1/2) + 0.30161224777398*Max(0, Abs(A) - 4.75438846526887)",
+          "fitness": Infinity
+        },
+        {
+          "expression": "3.99510925804638*(sqrt(0.487156206687336*A**2 + 1) - 1)**2.41863594169752 + log(exp(cosh(log(exp(0.299887351031102*Max(0, Abs(A) - 13.3177105853701)**3) + 1) - log(2)) - 1) + 1) + 0.164314927136172*Max(0, Abs(A) - 14.0574000645324) + 0.369064986328781*Max(0, Abs(A) - 10.7282809345256)**3 - log(2)",
+          "fitness": Infinity
+        },
+        {
+          "expression": "0.895621797735823*exp(2.57717631280846*A**2) + 5.87454480271814*exp(0.412584482416106*Abs(A)) - 2.42374602685969*Abs(A) + 0.438491334173069*Max(0, Abs(A) - 4.40265803496722) - 6.77016660045396",
+          "fitness": Infinity
+        },
+        {
+          "expression": "(3.27405264306957*exp(0.552658903401738*Abs(A)) - 1.80943434339839*Abs(A) - 3.27405264306957)**2.97195936111142 + 2.29589658010402*cosh(0.843911218926078*A) - 2.29589658010402",
+          "fitness": Infinity
+        },
+        {
+          "expression": "0.999010146516164*cosh(cosh(2.77191069246345*Abs(A)**2.65801559921466) - 1) - 0.999010146516164",
+          "fitness": Infinity
+        },
+        {
+          "expression": "cosh(2.11798107895693*A)**0.555802538256774 - 1",
+          "fitness": Infinity
+        },
+        {
+          "expression": "1.10158599260612*(sqrt(1.21054399161749*A**2 + 1) - 1)**2.17163588524392 + 0.393197653022177*log(exp(0.0370662245823531*Max(0, Abs(A) - 8.05281425117504)) + 1) + 1.66809969372089*cosh(0.124914712988321*A) + 0.213916977217027*Max(0, Abs(A) - 19.5437163945401)**2 - 1.940643538316",
+          "fitness": Infinity
+        },
+        {
+          "expression": "70.8281015323606*(exp(0.692279118477315*A**2) - 1)**2.38290512793461 + sinh(1.81487236373167*A)**2",
+          "fitness": Infinity
+        },
+        {
+          "expression": "0.224322952020237*sqrt(4.45785859625183*A**2 + 1) + 0.272207939125671*exp(1.30118902267405*exp(0.375374412578188*Max(0, Abs(A) - 4.68350675783515)**2)) + Abs(sinh(0.531845009191292*A))**3.47602837938597 - 1.22432295202024",
+          "fitness": Infinity
+        },
+        {
+          "expression": "0.165394591344488*exp(cosh(0.863553534492279*A) - 1) - 0.165394591344488",
+          "fitness": Infinity
+        },
+        {
+          "expression": "0.76424361828341*Abs(A)**1.54599184288736",
+          "fitness": Infinity
+        },
+        {
+          "expression": "0.283484079303284*cosh(2.55756856931484*A) + 2.04791324063916*cosh(sinh(1.10446100020596*A)**2) - 2.33139731994244",
+          "fitness": Infinity
+        },
+        {
+          "expression": "0.335239541713765*exp(2.9829416747438*A**2) + cosh(0.107392443638181*Max(0, Abs(A) - 17.5843851097144)**3) + 0.00319917301287931*Max(0, Abs(A) - 5.32608377769227)**1.9808289793483 - 1.33523954171376",
+          "fitness": Infinity
+        },
+        {
+          "expression": "2.87653914457437*log(cosh(0.267778983043014*A)) + 2.1923699943146*cosh(0.464006334950083*A) + 2.94890448468372*Abs(A)**1.7206547678667 - 2.1923699943146",
+          "fitness": Infinity
+        },
+        {
+          "expression": "2.61485667260259*cosh(2.05407432181478*A) - 2.61485667260259",
+          "fitness": Infinity
+        },
+        {
+          "expression": "0.594590444626341*exp(0.519882438802329*cosh(cosh(0.968095267796722*A) - 1)) - 1",
+          "fitness": Infinity
+        },
+        {
+          "expression": "log(0.607828136595829*(0.390509521105439*exp(0.940302928167519*cosh(3.38650901046296*A)) + 1.0)**0.718264635578761)",
+          "fitness": Infinity
+        },
+        {
+          "expression": "0.457372488294074*sqrt(2.18640173074213*A**2 + 1) - 0.457372488294074",
+          "fitness": Infinity
+        },
+        {
+          "expression": "0.209189745376342*exp(1.49213988624368*(exp(0.813749382409186*A**2) - 1)**1.94180364701065) - 0.209189745376342",
+          "fitness": Infinity
+        },
+        {
+          "expression": "0.152812187489836*exp(2.5581205333159*Abs(A)) - 0.390911994558667*Abs(A) - 0.152812187489836",
+          "fitness": Infinity
+        },
+        {
+          "expression": "0.0489038792084755*sqrt(6.67547225795156*A**2 + 1) + 0.132537633803939*exp(2.74682121862665*Abs(A)) - 0.364057184799227*Abs(A) - 0.181441513012414",
+          "fitness": Infinity
+        },
+        {
+          "expression": "0.5*cosh(3.2667354063262*A) + 2.3941388899176*cosh(1.35930563723797*sqrt(1.66480610159381*A**2 + 1) - 1.35930563723797) - 2.8941388899176",
+          "fitness": Infinity
+        },
+        {
+          "expression": "cosh(1.38074364253093*Abs(A)**1.42066286710958) - 1",
+          "fitness": Infinity
+        },
+        {
+          "expression": "0.418091941972292*exp(0.495933853125559*exp(0.564408692521211*exp(1.77176576698882*A**2))) - 1",
+          "fitness": Infinity
+        },
+        {
+          "expression": "cosh(cosh(2.12835554821327*A) - 1) - 1",
+          "fitness": Infinity
+        },
+        {
+          "expression": "0.445109528511136*exp(2.24663804287664*A**2) + 2.88744926878589*exp(Abs(sinh(2.01693015523672*A))**3.87916844462083) + 0.490070666621355*cosh(cosh(0.856325658799557*A) - 1) - 3.82262946391838",
+          "fitness": Infinity
+        },
+        {
+          "expression": "1.28834783930106*Abs(A)**2.78140662649933",
+          "fitness": Infinity
+        },
+        {
+          "expression": "log(exp(0.518483257102285*exp(0.656847542861336*exp(1.52242329421502*A**2)) - 1) + 1) - log(2)",
+          "fitness": Infinity
+        },
+        {
+          "expression": "cosh(0.0799102796526682*sqrt(11.5255668712697*A**2 + 1) + 1.0*cosh(log(cosh(0.702170527171265*A))) - 1.07991027965267) - 1",
+          "fitness": Infinity
+        },
+        {
+          "expression": "0.883609272277366*sqrt(1.13172194019949*A**2 + 1) - 0.883609272277366",
+          "fitness": Infinity
+        },
+        {
+          "expression": "log(0.385620738564864*exp(0.259753754546804*cosh(0.376195477025025*A)) + 0.5) + 0.271245335103006*Max(0, Abs(A) - 6.8035956181738)**2",
+          "fitness": Infinity
+        },
+        {
+          "expression": "2.12667990797144*sqrt(0.470216508018765*A**2 + 1) - 2.12667990797144",
+          "fitness": Infinity
+        }
+      ],
+      "final_population": [
+        {
+          "expression": "1.0*Max(0, Abs(A) - 2.50002438529566)",
+          "fitness": 0.10303111067774581
+        },
+        {
+          "expression": "1.0*Max(0, Abs(A) - 2.50002438529566)",
+          "fitness": 0.10303111067774581
+        },
+        {
+          "expression": "1.0*Max(0, Abs(A) - 2.50002438529566)",
+          "fitness": 0.10303111067774581
+        },
+        {
+          "expression": "1.0*Max(0, Abs(A) - 2.50002438529566)",
+          "fitness": 0.10303111067774581
+        },
+        {
+          "expression": "1.0*Max(0, Abs(A) - 2.50002438529566)",
+          "fitness": 0.10303111067774581
+        },
+        {
+          "expression": "1.0*Max(0, Abs(A) - 2.50002438529566)",
+          "fitness": 0.10303111067774581
+        },
+        {
+          "expression": "1.0*Max(0, Abs(A) - 2.50002438529566)",
+          "fitness": 0.10303111067774581
+        },
+        {
+          "expression": "1.0*Max(0, Abs(A) - 2.50002438529566)",
+          "fitness": 0.10303111067774581
+        },
+        {
+          "expression": "1.0*Max(0, Abs(A) - 2.50002438529566)",
+          "fitness": 0.10303111067774581
+        },
+        {
+          "expression": "1.0*Max(0, Abs(A) - 2.50002438529566)",
+          "fitness": 0.10303111067774581
+        },
+        {
+          "expression": "1.0*Max(0, Abs(A) - 2.50002438529566)",
+          "fitness": 0.10303111067774581
+        },
+        {
+          "expression": "1.0*Max(0, Abs(A) - 2.50002438529566)",
+          "fitness": 0.10303111067774581
+        },
+        {
+          "expression": "1.0*Max(0, Abs(A) - 2.50002438529566)",
+          "fitness": 0.10303111067774581
+        },
+        {
+          "expression": "1.0*Max(0, Abs(A) - 2.50002438529566)",
+          "fitness": 0.10303111067774581
+        },
+        {
+          "expression": "1.0*Max(0, Abs(A) - 2.50002438529566)",
+          "fitness": 0.10303111067774581
+        },
+        {
+          "expression": "0.470693013279325*Max(0, Abs(A) - 2.22289229326857)**2",
+          "fitness": 0.2337923703792975
+        },
+        {
+          "expression": "0.470693013279325*Max(0, Abs(A) - 2.22289229326857)**2",
+          "fitness": 0.2337923703792975
+        },
+        {
+          "expression": "0.470693013279325*Max(0, Abs(A) - 2.22289229326857)**2",
+          "fitness": 0.2337923703792975
+        },
+        {
+          "expression": "0.470693013279325*Max(0, Abs(A) - 2.22289229326857)**2",
+          "fitness": 0.2337923703792975
+        },
+        {
+          "expression": "0.470693013279325*Max(0, Abs(A) - 2.22289229326857)**2",
+          "fitness": 0.2337923703792975
+        },
+        {
+          "expression": "0.470693013279325*Max(0, Abs(A) - 2.22289229326857)**2",
+          "fitness": 0.2337923703792975
+        },
+        {
+          "expression": "0.470693013279325*Max(0, Abs(A) - 2.22289229326857)**2",
+          "fitness": 0.2337923703792975
+        },
+        {
+          "expression": "0.470693013279325*Max(0, Abs(A) - 2.22289229326857)**2",
+          "fitness": 0.2337923703792975
+        },
+        {
+          "expression": "0.470693013279325*Max(0, Abs(A) - 2.22289229326857)**2",
+          "fitness": 0.2337923703792975
+        },
+        {
+          "expression": "0.470693013279325*Max(0, Abs(A) - 2.22289229326857)**2",
+          "fitness": 0.2337923703792975
+        },
+        {
+          "expression": "0.00099639935155539*Abs(A)**5.0",
+          "fitness": 0.3101562631185323
+        },
+        {
+          "expression": "0.00322594286902854*Abs(A)**3.57330576031859",
+          "fitness": 0.3242312122269859
+        },
+        {
+          "expression": "0.00322594286902854*Abs(A)**3.57330576031859",
+          "fitness": 0.3242312122269859
+        },
+        {
+          "expression": "0.00322594286902854*Abs(A)**3.57330576031859",
+          "fitness": 0.3242312122269859
+        },
+        {
+          "expression": "0.00322601952367378*Abs(A)**3.57328598585936",
+          "fitness": 0.32423121237204267
+        },
+        {
+          "expression": "sinh(0.13956647206485*A)**2",
+          "fitness": 0.44515150984250407
+        },
+        {
+          "expression": "1.0*Max(0, Abs(A) - 2.50002438529566) + 0.470693013279325*Max(0, Abs(A) - 2.22289229326857)**2",
+          "fitness": 1000000.0
+        },
+        {
+          "expression": "0.941386026558651*Max(0, Abs(A) - 2.22289229326857)**2",
+          "fitness": 1000000.0
+        },
+        {
+          "expression": "0.00322594286902854*Abs(A)**3.57330576031859 + 1.0*Max(0, Abs(A) - 2.50002438529566)",
+          "fitness": 1000000.0
+        },
+        {
+          "expression": "exp(cosh(1.63454364229858*cosh(0.255843777642561*A) - 1.63454364229858) - 1) + 1.0*Max(0, Abs(A) - 2.50002438529566) - 1",
+          "fitness": 1000000.0
+        },
+        {
+          "expression": "0.0401845285079136*sqrt(2.52323096317443*A**2 + 1) + 0.00322595945233314*Abs(A)**3.5733018012834 - 0.0401845285079136",
+          "fitness": 1000000.0
+        },
+        {
+          "expression": "1.0*Max(0, Abs(A) - 2.50002438529566) + 0.470693013279325*Max(0, Abs(A) - 2.22289229326857)**2",
+          "fitness": 1000000.0
+        },
+        {
+          "expression": "log(0.00511548163510372*exp(4.5823365421409*exp(0.467150167568876*Abs(A)) - 2.1406392835181*Abs(A)) + 1/2) + 2.0*Max(0, Abs(A) - 2.50002438529566) + 0.470693013279325*Max(0, Abs(A) - 2.22289229326857)**2",
+          "fitness": 1000000.0
+        },
+        {
+          "expression": "1.0*Max(0, Abs(A) - 2.50002438529566) + 0.470693013279325*Max(0, Abs(A) - 2.22289229326857)**2",
+          "fitness": 1000000.0
+        },
+        {
+          "expression": "0.941386026558651*Max(0, Abs(A) - 2.22289229326857)**2",
+          "fitness": 1000000.0
+        },
+        {
+          "expression": "1.0*Max(0, Abs(A) - 2.50002438529566) + 0.470693013279325*Max(0, Abs(A) - 2.22289229326857)**2",
+          "fitness": 1000000.0
+        },
+        {
+          "expression": "1.0*Max(0, Abs(A) - 2.50002438529566) + 0.470693013279325*Max(0, Abs(A) - 2.22289229326857)**2",
+          "fitness": 1000000.0
+        },
+        {
+          "expression": "1.0*exp(sinh(1.41664530416663*A)**2) + 1.0*Max(0, Abs(A) - 2.50002438529566) - 1.0",
+          "fitness": 1000000.0
+        },
+        {
+          "expression": "exp(cosh(2.31746700615187*A) - 1) + 0.470693013279325*Max(0, Abs(A) - 2.22289229326857)**2 - 1",
+          "fitness": 1000000.0
+        },
+        {
+          "expression": "1.0*Max(0, Abs(A) - 2.50002438529566) + 0.470693013279325*Max(0, Abs(A) - 2.22289229326857)**2",
+          "fitness": 1000000.0
+        },
+        {
+          "expression": "log(exp(1.49215277585709*Abs(A)**1.92559672537683)/4 + 3/4)**1.64721543717136 + 0.470693013279325*Max(0, Abs(A) - 2.22289229326857)**2",
+          "fitness": 1000000.0
+        },
+        {
+          "expression": "1.0*Max(0, Abs(A) - 2.50002438529566) + 0.470693013279325*Max(0, Abs(A) - 2.22289229326857)**2",
+          "fitness": 1000000.0
+        },
+        {
+          "expression": "2.0*Max(0, Abs(A) - 2.50002438529566)",
+          "fitness": 1000000.0
+        },
+        {
+          "expression": "12.5766783629022*exp(0.281979166720342*Abs(A)) - 3.54636128488091*Abs(A) + 1.0*Max(0, Abs(A) - 2.50002438529566) - 12.5766783629022",
+          "fitness": 1000000.0
+        },
+        {
+          "expression": "2.0*Max(0, Abs(A) - 2.50002438529566)",
+          "fitness": 1000000.0
+        },
+        {
+          "expression": "0.941386026558651*Max(0, Abs(A) - 2.22289229326857)**2",
+          "fitness": 1000000.0
+        },
+        {
+          "expression": "0.941386026558651*Max(0, Abs(A) - 2.22289229326857)**2",
+          "fitness": 1000000.0
+        },
+        {
+          "expression": "1.0*Max(0, Abs(A) - 2.50002438529566) + 0.470693013279325*Max(0, Abs(A) - 2.22289229326857)**2",
+          "fitness": 1000000.0
+        },
+        {
+          "expression": "1.0*cosh(0.821394842321589*exp(1.21744129433976*A**2) - 0.821394842321589) + 1.0*Max(0, Abs(A) - 2.50002438529566) - 1.0",
+          "fitness": 1000000.0
+        },
+        {
+          "expression": "2.0*Max(0, Abs(A) - 2.50002438529566)",
+          "fitness": 1000000.0
+        },
+        {
+          "expression": "0.941386026558651*Max(0, Abs(A) - 2.22289229326857)**2",
+          "fitness": 1000000.0
+        },
+        {
+          "expression": "0.112518632924481*exp(2.98117710000902*Abs(A)) - 0.335437971798782*Abs(A) + 1.0*Max(0, Abs(A) - 2.50002438529566) - 0.112518632924481",
+          "fitness": 1000000.0
+        },
+        {
+          "expression": "3.55435987122298*exp(0.530419279736117*Abs(A)) - 1.88530100281705*Abs(A) + 1.7003778266576*Abs(A)**2.29998849931533 - 3.55435987122298",
+          "fitness": 1000000.0
+        },
+        {
+          "expression": "1.0*Max(0, Abs(A) - 2.50002438529566) + 0.470320948630005*Max(0, Abs(A) - 2.22246835946166)**2",
+          "fitness": 1000000.0
+        },
+        {
+          "expression": "0.825581319134227*exp(0.191667511528485*exp(2.28415592863541*Abs(A)) - 0.437798482784586*Abs(A)) - 1",
+          "fitness": 1000000.0
+        },
+        {
+          "expression": "0.941386026558651*Max(0, Abs(A) - 2.22289229326857)**2",
+          "fitness": 1000000.0
+        },
+        {
+          "expression": "0.00322594286902854*Abs(A)**3.57330576031859 + 0.470693013279325*Max(0, Abs(A) - 2.22289229326857)**2 + 0.470320948630005*Max(0, Abs(A) - 2.22246835946166)**2",
+          "fitness": 1000000.0
+        },
+        {
+          "expression": "0.368783593402046*exp(0.997545274726218*cosh(1.37140885472949*sqrt(0.729177149871366*A**2 + 1) - 1.37140885472949)) + 0.470693013279325*Max(0, Abs(A) - 2.22289229326857)**2 - 1",
+          "fitness": 1000000.0
+        },
+        {
+          "expression": "cosh(2.02295651993894*A) + 0.00322594286902854*Abs(A)**3.57330576031859 - 1",
+          "fitness": 1000000.0
+        },
+        {
+          "expression": "1.0*Max(0, Abs(A) - 2.50002438529566) + 0.470693013279325*Max(0, Abs(A) - 2.22289229326857)**2 + 0.470320948630005*Max(0, Abs(A) - 2.22246835946166)**2",
+          "fitness": 1000000.0
+        },
+        {
+          "expression": "0.133884275398588*exp(0.150154467534063*Max(0, Abs(A) - 22.7572974049084)**2) + 1.0*Max(0, Abs(A) - 2.50002438529566) + 0.470693013279325*Max(0, Abs(A) - 2.22289229326857)**2 - 0.133884275398588",
+          "fitness": 1000000.0
+        },
+        {
+          "expression": "0.941386026558651*Max(0, Abs(A) - 2.22289229326857)**2",
+          "fitness": 1000000.0
+        },
+        {
+          "expression": "0.022333592507226*cosh(1.23266011409847*sqrt(0.806186617564205*A**2 + 1) - 1.23266011409847) + 1.0*Max(0, Abs(A) - 2.50002438529566) - 0.022333592507226",
+          "fitness": 1000000.0
+        },
+        {
+          "expression": "sinh(1.3213312751534*A)**2 + 0.00322594286902854*Abs(A)**3.57330576031859",
+          "fitness": 1000000.0
+        },
+        {
+          "expression": "0.941386026558651*Max(0, Abs(A) - 2.22289229326857)**2",
+          "fitness": 1000000.0
+        },
+        {
+          "expression": "2.0*Max(0, Abs(A) - 2.50002438529566)",
+          "fitness": 1000000.0
+        },
+        {
+          "expression": "1.0*Max(0, Abs(A) - 2.50002438529566) + 0.470693013279325*Max(0, Abs(A) - 2.22289229326857)**2",
+          "fitness": 1000000.0
+        },
+        {
+          "expression": "cosh(0.973074122681519*exp(0.0272950201688479*sqrt(36.6367195852564*A**2 + 1)) - 1) + 0.470693013279325*Max(0, Abs(A) - 2.22289229326857)**2 + 0.470798352475246*Max(0, Abs(A) - 2.22284311508928)**2 - 1",
+          "fitness": 1000000.0
+        },
+        {
+          "expression": "0.884295048383048*exp(0.122964506892493*exp(2.8517412241088*Abs(A)) - 0.350662953407531*Abs(A)) - 1",
+          "fitness": 1000000.0
+        },
+        {
+          "expression": "0.814566725371431*Abs(A)**1.99479284222727 + 0.470693013279325*Max(0, Abs(A) - 2.22289229326857)**2",
+          "fitness": 1000000.0
+        }
+      ],
+      "generations_population": [
+        [
+          {
+            "expression": "1.0*Max(0, Abs(A) - 2.50020522607081)",
+            "fitness": 0.023031110677745815
+          },
+          {
+            "expression": "0.470693013279325*Max(0, Abs(A) - 2.22289229326857)**2",
+            "fitness": 0.1337923703792975
+          },
+          {
+            "expression": "0.195995030528623*Max(0, Abs(A) - 1.93844329892131)**3",
+            "fitness": 0.2039835132804253
+          },
+          {
+            "expression": "0.00322594153246602*Abs(A)**3.57330576031094",
+            "fitness": 0.26423121222709073
+          },
+          {
+            "expression": "0.00322597222968101*Abs(A)**3.57330180131986",
+            "fitness": 0.26423121225511337
+          },
+          {
+            "expression": "0.0032259775504379*Abs(A)**3.57328598555969",
+            "fitness": 0.2642312123865598
+          },
+          {
+            "expression": "log(cosh(0.975485233221184*A))",
+            "fitness": 0.3528457342080867
+          },
+          {
+            "expression": "log(cosh(0.975485224304388*A))",
+            "fitness": 0.352845734208104
+          },
+          {
+            "expression": "log(cosh(0.975485223445061*A))",
+            "fitness": 0.3528457342081057
+          },
+          {
+            "expression": "log(cosh(0.975485223354478*A))",
+            "fitness": 0.35284573420810594
+          },
+          {
+            "expression": "0.515389463118845*Abs(A)**1.33265168728978",
+            "fitness": 0.3581014076816878
+          },
+          {
+            "expression": "sinh(0.139566472632499*A)**2",
+            "fitness": 0.38515150984250335
+          },
+          {
+            "expression": "cosh(0.460349847330204*A) - 1",
+            "fitness": 0.402549478477052
+          },
+          {
+            "expression": "cosh(0.460349709993064*A) - 1",
+            "fitness": 0.40254947847714245
+          },
+          {
+            "expression": "2.54213577237828*Abs(A)**1.34300424631267",
+            "fitness": 0.6153975392913613
+          },
+          {
+            "expression": "0.0941755997658815*sqrt(10.6184617086164*A**2 + 1) - 0.0941755997658815",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "0.126980938341169*sqrt(7.87519775065157*A**2 + 1) - 0.126980938341169",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "1.0469986809831*exp(0.955111040885962*A**2) - 1.0469986809831",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "1.36598880404223*sqrt(0.732070421837134*A**2 + 1) - 1.36598880404223",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "0.217785407042584*exp(2.14281960919503*Abs(A)) - 0.46667484080737*Abs(A) - 0.217785407042584",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "cosh(2.05429601306729*A) - 1",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "1.21719946946816*sqrt(0.821558031435011*A**2 + 1) - 1.21719946946816",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "0.439307434652953*exp(2.27631021266459*A**2) - 0.439307434652953",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "cosh(log(exp(0.43842633052725*exp(0.824563484642653*exp(1.21276289652018*A**2)) - 1) + 1) - log(2)) - 1",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "cosh(0.279661069147787*cosh(0.50616275376279*A) - 0.279661069147787) - 1",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "21.0904340551978*sinh(1.8828247655118*A)**2",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "0.319275273374014*exp(0.0561938662724432*Max(0, Abs(A) - 22.4750348106935)) - 0.319275273374014",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "0.0240568944775243*Max(0, Abs(A) - 20.0059739680526)**1.22401494742526",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "(5.0*exp(0.0764374234222089*A**2) - 13.0825969169109)**2.65860511496689",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "4.06819913962915*sqrt(0.64396613603243*A**2 + 1) + 0.851263341479028*exp(1.17472461372828*A**2) - 4.91946248110818",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "cosh(0.205392480673977*Max(0, Abs(A) - 21.8196089279129)**2) - 1",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "0.000632645085077648*sqrt(67.9303648725635*A**2 + 1) - 0.000632645085077648",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "0.347618580328283*exp(1.69608849881862*Abs(A)) - 0.589591876070458*Abs(A) - 0.347618580328283",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "1.50635947981588*exp(1.42715529986546*A**2) + 0.0861592568882651*Max(0, Abs(A) - 24.9279854887648) - 1.50635947981588",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "exp(sinh(0.499456549656797*A)**2) - 1",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "cosh(2.51213996394851*A) - 1",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "1.20004188217891*sqrt(0.833304249501949*A**2 + 1) - 1.20004188217891",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "0.140132246045814*(cosh(0.451384179716318*A) - 1)**2.83513912015046",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "cosh(-1.1177648828018*exp(1.19214615245345*Abs(A)) + 1.33253910437975*Abs(A) + 1.1177648828018) + 0.130427788625929*Max(0, Abs(A) - 14.661947388924)**2 - 1",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "4.01511357586955*(cosh(2.29764335424376*A) - 1)**2.5458252736801 + 2.38882538509829*exp(0.418615779218561*A**2) + log(exp(cosh(0.856562580573488*A) - 1) + 1) + cosh(log(exp(1.40637832471815*Abs(A)**2.35271242453423) + 1) - log(2)) - 3.38882538509829 - log(2)",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "1.6130614904285*exp(0.787362158760672*Abs(A)) - 1.27006357731749*Abs(A) - 1.6130614904285",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "log((0.118398936958015*exp(2.13369553496768*exp(0.376336704877815*A**2)) + 1)*cosh(2.67919926764371*A)/2)",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "0.450349055498062*exp(0.797732318016576*cosh(3.56783452246138*A)) - 1.0",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "(0.651247131936523*exp(0.428866089860498*exp(2.3317301685598*A**2)) - 1)**1.84885116143885",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "0.0047536207089353*sqrt(113.572448997571*A**2 + 1) + 0.5*cosh(2.71174036437165*A) + 1.20456318407748*Abs(A)**2.60094640095227 - 0.504753620708935",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "log(0.231207887941131*exp(0.771290844813519*sqrt(1.29652777123496*A**2 + 1)) + 1/2) + 0.30161224777398*Max(0, Abs(A) - 4.75438846526887)",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "3.99510925804638*(sqrt(0.487156206687336*A**2 + 1) - 1)**2.41863594169752 + log(exp(cosh(log(exp(0.299887351031102*Max(0, Abs(A) - 13.3177105853701)**3) + 1) - log(2)) - 1) + 1) + 0.164314927136172*Max(0, Abs(A) - 14.0574000645324) + 0.369064986328781*Max(0, Abs(A) - 10.7282809345256)**3 - log(2)",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "0.895621797735823*exp(2.57717631280846*A**2) + 5.87454480271814*exp(0.412584482416106*Abs(A)) - 2.42374602685969*Abs(A) + 0.438491334173069*Max(0, Abs(A) - 4.40265803496722) - 6.77016660045396",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "(3.27405264306957*exp(0.552658903401738*Abs(A)) - 1.80943434339839*Abs(A) - 3.27405264306957)**2.97195936111142 + 2.29589658010402*cosh(0.843911218926078*A) - 2.29589658010402",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "0.999010146516164*cosh(cosh(2.77191069246345*Abs(A)**2.65801559921466) - 1) - 0.999010146516164",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "cosh(2.11798107895693*A)**1.0 - 1",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "1.10158599260612*(sqrt(1.21054399161749*A**2 + 1) - 1)**2.17163588524392 + 0.393197653022177*log(exp(0.0370662245823531*Max(0, Abs(A) - 8.05281425117504)) + 1) + 1.66809969372089*cosh(0.124914712988321*A) + 0.213916977217027*Max(0, Abs(A) - 19.5437163945401)**2 - 1.940643538316",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "70.8281015323606*(exp(0.692279118477315*A**2) - 1)**2.38290512793461 + sinh(1.81487236373167*A)**2",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "0.224322952020237*sqrt(4.45785859625183*A**2 + 1) + 0.272207939125671*exp(1.30118902267405*exp(0.375374412578188*Max(0, Abs(A) - 4.68350675783515)**2)) + Abs(sinh(0.531845009191292*A))**3.47602837938597 - 1.22432295202024",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "0.165394591344488*exp(cosh(0.863553534492279*A) - 1) - 0.165394591344488",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "0.283484079303284*cosh(2.55756856931484*A) + 2.04791324063916*cosh(sinh(1.10446100020596*A)**2) - 2.33139731994244",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "0.335239541713765*exp(2.9829416747438*A**2) + cosh(0.107392443638181*Max(0, Abs(A) - 17.5843851097144)**3) + 0.00319917301287931*Max(0, Abs(A) - 5.32608377769227)**1.9808289793483 - 1.33523954171376",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "2.87653914457437*log(cosh(0.267778983043014*A)) + 2.1923699943146*cosh(0.464006334950083*A) + 2.94890448468372*Abs(A)**1.7206547678667 - 2.1923699943146",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "2.61485667260259*cosh(2.05407432181478*A) - 2.61485667260259",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "0.594590444626341*exp(0.519882438802329*cosh(cosh(0.968095267796722*A) - 1)) - 1",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "log(0.607828136595829*(0.390509521105439*exp(0.940302928167519*cosh(3.38650901046296*A)) + 1.0)**0.718264635578761)",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "0.457372488294074*sqrt(2.18640173074213*A**2 + 1) - 0.457372488294074",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "0.209189745376342*exp(1.49213988624368*(exp(0.813749382409186*A**2) - 1)**1.94180364701065) - 0.209189745376342",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "0.152812187489836*exp(2.5581205333159*Abs(A)) - 0.390911994558667*Abs(A) - 0.152812187489836",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "0.0489038792084755*sqrt(6.67547225795156*A**2 + 1) + 0.132537633803939*exp(2.74682121862665*Abs(A)) - 0.364057184799227*Abs(A) - 0.181441513012414",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "0.5*cosh(3.2667354063262*A) + 2.3941388899176*cosh(1.35930563723797*sqrt(1.66480610159381*A**2 + 1) - 1.35930563723797) - 2.8941388899176",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "cosh(1.38074364253093*Abs(A)**1.42066286710958) - 1",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "0.418091941972292*exp(0.495933853125559*exp(0.564408692521211*exp(1.77176576698882*A**2))) - 1",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "cosh(cosh(2.12835554821327*A) - 1) - 1",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "0.445109528511136*exp(2.24663804287664*A**2) + 2.88744926878589*exp(Abs(sinh(2.01693015523672*A))**3.87916844462083) + 0.490070666621355*cosh(cosh(0.856325658799557*A) - 1) - 3.82262946391838",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "log(exp(0.518483257102285*exp(0.656847542861336*exp(1.52242329421502*A**2)) - 1) + 1) - log(2)",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "cosh(0.0799102796526682*sqrt(11.5255668712697*A**2 + 1) + 1.0*cosh(log(cosh(0.702170527171265*A))) - 1.07991027965267) - 1",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "0.883609272277366*sqrt(1.13172194019949*A**2 + 1) - 0.883609272277366",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "log(0.385620738564864*exp(0.259753754546804*cosh(0.376195477025025*A)) + 0.5) + 0.271245335103006*Max(0, Abs(A) - 6.8035956181738)**2",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "2.12667990797144*sqrt(0.470216508018765*A**2 + 1) - 2.12667990797144",
+            "fitness": 1000000.0
+          }
+        ],
+        [
+          {
+            "expression": "1.0*Max(0, Abs(A) - 2.50002438529566)",
+            "fitness": 0.023031110677745815
+          },
+          {
+            "expression": "0.470693013279325*Max(0, Abs(A) - 2.22289229326857)**2",
+            "fitness": 0.1337923703792975
+          },
+          {
+            "expression": "0.470693013279325*Max(0, Abs(A) - 2.22289229326857)**2",
+            "fitness": 0.1337923703792975
+          },
+          {
+            "expression": "0.470693013279325*Max(0, Abs(A) - 2.22289229326857)**2",
+            "fitness": 0.1337923703792975
+          },
+          {
+            "expression": "0.47059163581795*Max(0, Abs(A) - 2.22243392832084)**2",
+            "fitness": 0.133792378328998
+          },
+          {
+            "expression": "0.195995030528623*Max(0, Abs(A) - 1.93844329892131)**3",
+            "fitness": 0.2039835132804253
+          },
+          {
+            "expression": "0.195995030528623*Max(0, Abs(A) - 1.93844329892131)**3",
+            "fitness": 0.2039835132804253
+          },
+          {
+            "expression": "0.195995030528623*Max(0, Abs(A) - 1.93844329892131)**3",
+            "fitness": 0.2039835132804253
+          },
+          {
+            "expression": "0.00322594369245405*Abs(A)**3.5733059860457",
+            "fitness": 0.26423121222532914
+          },
+          {
+            "expression": "0.00322594286902854*Abs(A)**3.57330576031859",
+            "fitness": 0.2642312122269859
+          },
+          {
+            "expression": "0.00322594286902854*Abs(A)**3.57330576031859",
+            "fitness": 0.2642312122269859
+          },
+          {
+            "expression": "0.00322594937203668*Abs(A)**3.57330345235302",
+            "fitness": 0.2642312122432591
+          },
+          {
+            "expression": "0.00322595945257353*Abs(A)**3.5733018012834",
+            "fitness": 0.26423121225461504
+          },
+          {
+            "expression": "0.00322602980840418*Abs(A)**3.57328598584065",
+            "fitness": 0.2642312123722019
+          },
+          {
+            "expression": "log(cosh(0.975485233221184*A))",
+            "fitness": 0.3528457342080867
+          },
+          {
+            "expression": "log(cosh(0.975485224304388*A))",
+            "fitness": 0.352845734208104
+          },
+          {
+            "expression": "log(cosh(0.975485223445061*A))",
+            "fitness": 0.3528457342081057
+          },
+          {
+            "expression": "log(cosh(0.975485223354478*A))",
+            "fitness": 0.35284573420810594
+          },
+          {
+            "expression": "log(cosh(0.97548511067009*A))",
+            "fitness": 0.35284573420847387
+          },
+          {
+            "expression": "0.515389463118845*Abs(A)**1.33265168728978",
+            "fitness": 0.3581014076816878
+          },
+          {
+            "expression": "0.515389463118845*Abs(A)**1.33265168728978",
+            "fitness": 0.3581014076816878
+          },
+          {
+            "expression": "sinh(0.139566472632499*A)**2",
+            "fitness": 0.38515150984250335
+          },
+          {
+            "expression": "cosh(0.460349847330204*A) - 1",
+            "fitness": 0.402549478477052
+          },
+          {
+            "expression": "cosh(0.460349714821689*A) - 1",
+            "fitness": 0.4025494784771379
+          },
+          {
+            "expression": "cosh(0.460349709993064*A) - 1",
+            "fitness": 0.40254947847714245
+          },
+          {
+            "expression": "2.54213577237828*Abs(A)**1.34300424631267",
+            "fitness": 0.6153975392913613
+          },
+          {
+            "expression": "log(cosh(0.975485223354478*A)) + 0.195995030528623*Max(0, Abs(A) - 1.93844329892131)**3",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "sinh(1.81487236373167*A)**2 + 0.0032259775504379*Abs(A)**3.57328598555969",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "log(exp(0.518483257102285*exp(0.656847542861336*exp(1.52242329421502*A**2)) - 1) + 1) + sinh(0.139566472632499*A)**2 - log(2)",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "sinh(1.47066833873378*A)**2",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "0.439307434652953*exp(2.27631021266459*A**2) - 0.439307434652953",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "log((exp(0.695473905855496*Abs(A)**1.439285346564) + 1)*cosh(0.975485224304388*A)/2) + sinh(1.81487236373167*A)**2",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "log(0.385620738564864*exp(0.259753754546804*cosh(0.376195477025025*A)) + 0.5) + 0.271245335103006*Max(0, Abs(A) - 6.8035956181738)**2",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "cosh(0.460349709993064*A) + 0.195995030528623*Max(0, Abs(A) - 1.93844329892131)**3 - 1",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "0.582909300529669*exp(1.7155327579974*A**2) + 0.999010146516164*cosh(cosh(2.77191069246345*Abs(A)**2.65801559921466) - 1) - 1.58191944704583",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "0.217785407042584*exp(2.14281960919503*Abs(A)) - 0.46667484080737*Abs(A) + 0.00322594153246602*Abs(A)**3.57330576031094 - 0.217785407042584",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "log(cosh(0.975485233221184*A)) + 0.491609857478331*Max(0, Abs(A) - 11.8927021272603)**3",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "(log(exp(cosh(1.47059461447246*A) - 1) + 1) - log(2))**1.02684228545515 + 0.122177389370764*exp(2.86091252758965*Abs(A)) + sinh(1.6333677031631*A)**2 + cosh(1.78771062802733*A) - 0.349538823839018*Abs(A) - 1.12217738937076",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "0.165394591344488*exp(cosh(0.863553534492279*A) - 1) - 0.165394591344488",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "0.140132246045814*(cosh(0.451384179716318*A) - 1)**2.83513912015046 + 2.72037517475337*Abs(A)**1.29218991172304 + 0.515389463118845*Abs(A)**1.33265168728978",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "0.0476991544513022*(sqrt(3.75256210937689*A**2 + 1) - 1)**2.0939436544164 + log(cosh(0.975485223354478*A))",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "1.6130614904285*exp(0.787362158760672*Abs(A)) - 1.27006357731749*Abs(A) + 0.00322597222968101*Abs(A)**3.57330180131986 - 1.6130614904285",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "cosh(0.460349847330204*A) + 0.00322594153246602*Abs(A)**3.57330576031094 - 1",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "log(0.231207887941131*exp(0.771290844813519*sqrt(1.29652777123496*A**2 + 1)) + 1/2)",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "cosh(0.0799102796526682*sqrt(11.5255668712697*A**2 + 1) + 1.0*cosh(log(cosh(0.702170527171265*A))) - 1.07991027965267) + 0.385893783200002*Max(0, Abs(A) - 24.1369176052816)**3 - 1",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "cosh(5.0*log(cosh(0.196510125266042*A))) - 1",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "cosh(0.460349709993064*A) + 0.470693013279325*Max(0, Abs(A) - 2.22289229326857)**2 - 1",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "0.141848438139532*sqrt(7.04977801036011*A**2 + 1) + log(cosh(0.975485223354478*A)) - 0.141848438139532",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "1.0469986809831*exp(0.955111040885962*A**2) + log(0.137608950584624*exp(1.2901921271851*cosh(2.56437046817285*A)) + 0.5) + cosh(2.51213996394851*A) - 2.0469986809831",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "cosh(0.205392480673977*Max(0, Abs(A) - 21.8196089279129)**2) - 1",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "1.21719946946816*sqrt(0.821558031435011*A**2 + 1) + 0.470693013279325*Max(0, Abs(A) - 2.22289229326857)**2 - 1.21719946946816",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "Abs(sinh(0.531845009191292*A))**3.47602837938597",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "0.152812187489836*exp(2.5581205333159*Abs(A)) + cosh(1.10208376793048*A) - 0.390911994558667*Abs(A) - 1.15281218748984",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "log(0.231207887941131*exp(0.771290844813519*sqrt(1.29652777123496*A**2 + 1)) + 1/2) + 0.30161224777398*Max(0, Abs(A) - 4.75438846526887)",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "cosh(0.93549843089872*A) + cosh(1.61171286579787*cosh(0.313498037813634*A) - 1.61171286579787) - 2",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "cosh(2.11798107895693*A)**1.0 - 1",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "2.61485667260259*cosh(2.05407432181478*A) + cosh(2.05429601306729*A) - 3.61485667260259",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "2.12667990797144*sqrt(0.470216508018765*A**2 + 1) - 2.12667990797144",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "cosh(0.205392480673977*Max(0, Abs(A) - 21.8196089279129)**2) - 1",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "2.1923699943146*cosh(0.464006334950083*A) + 2.94890448468372*Abs(A)**1.7206547678667 - 2.1923699943146",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "0.883609272277366*sqrt(1.13172194019949*A**2 + 1) + cosh(0.205392480673977*Max(0, Abs(A) - 21.8196089279129)**2) + 0.201425672777837*Max(0, Abs(A) - 13.0469870333454) - 1.88360927227737",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "0.131672503918252*exp(2.75583018584838*Abs(A)) - 0.362867060944159*Abs(A) - 0.131672503918252",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "0.132537633803939*exp(2.74682121862665*Abs(A)) - 0.364057184799227*Abs(A) + 1.0*Max(0, Abs(A) - 2.50020522607081) - 0.132537633803939",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "4.06819913962915*sqrt(0.64396613603243*A**2 + 1) + 0.851263341479028*exp(1.17472461372828*A**2) - 4.91946248110818",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "log(0.231207887941131*exp(0.771290844813519*sqrt(1.29652777123496*A**2 + 1)) + 1/2)",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "0.439307434652953*exp(2.27631021266459*A**2) + 0.0578630626486788*exp(0.978057483762515*sqrt(1.0224347920258*A**2 + 1)) - 0.593181839074706",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "0.457372488294074*sqrt(2.18640173074213*A**2 + 1) + 2.29641049973208*cosh(2.41067238312943*A) + 2.29641049973208*cosh(3.46888783426818*A) - 5.05019348775823",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "sinh(1.81487236373167*A)**2 + 0.00322594153246602*Abs(A)**3.57330576031094",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "0.224322952020237*sqrt(4.45785859625183*A**2 + 1) + 0.272207939125671*exp(1.30118902267405*exp(0.375374412578188*Max(0, Abs(A) - 4.68350675783515)**2)) + Abs(sinh(0.531845009191292*A))**3.47602837938597 - 1.22432295202024",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "sinh(0.151020686153549*A)**2 + 0.0032259775504379*Abs(A)**3.57328598555969",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "0.883609272277366*sqrt(1.13172194019949*A**2 + 1) + log(cosh(0.975485223354478*A)) + 1.52093914717308*Max(0, Abs(A) - 2.24014535933505) + 1.76536496543883*Max(0, Abs(A) - 0.664296931466356)**3 - 0.883609272277366",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "0.000632645085077648*sqrt(67.9303648725635*A**2 + 1) + log(cosh(0.975485223445061*A)) - 0.000632645085077648",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "0.439307434652953*exp(2.27631021266459*A**2) - 0.439307434652953",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "0.335239541713765*exp(2.9829416747438*A**2) + cosh(0.107392443638181*Max(0, Abs(A) - 17.5843851097144)**3) + 0.00319917301287931*Max(0, Abs(A) - 5.32608377769227)**1.9808289793483 - 1.33523954171376",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "1.0469986809831*exp(0.955111040885962*A**2) + 0.439307434652953*exp(2.27631021266459*A**2) - 1.48630611563605",
+            "fitness": 1000000.0
+          }
+        ],
+        [
+          {
+            "expression": "1.0*Max(0, Abs(A) - 2.50002438529566)",
+            "fitness": 0.03903111067774581
+          },
+          {
+            "expression": "1.0*Max(0, Abs(A) - 2.50002438529566)",
+            "fitness": 0.03903111067774581
+          },
+          {
+            "expression": "0.470693013279325*Max(0, Abs(A) - 2.22289229326857)**2",
+            "fitness": 0.1537923703792975
+          },
+          {
+            "expression": "0.470693013279325*Max(0, Abs(A) - 2.22289229326857)**2",
+            "fitness": 0.1537923703792975
+          },
+          {
+            "expression": "0.470693013279325*Max(0, Abs(A) - 2.22289229326857)**2",
+            "fitness": 0.1537923703792975
+          },
+          {
+            "expression": "0.470693013279325*Max(0, Abs(A) - 2.22289229326857)**2",
+            "fitness": 0.1537923703792975
+          },
+          {
+            "expression": "0.470693013279325*Max(0, Abs(A) - 2.22289229326857)**2",
+            "fitness": 0.1537923703792975
+          },
+          {
+            "expression": "0.470693013279325*Max(0, Abs(A) - 2.22289229326857)**2",
+            "fitness": 0.1537923703792975
+          },
+          {
+            "expression": "0.470693013279325*Max(0, Abs(A) - 2.22289229326857)**2",
+            "fitness": 0.1537923703792975
+          },
+          {
+            "expression": "0.470693013279325*Max(0, Abs(A) - 2.22289229326857)**2",
+            "fitness": 0.1537923703792975
+          },
+          {
+            "expression": "0.470320948630005*Max(0, Abs(A) - 2.22246835946166)**2",
+            "fitness": 0.15379237542684382
+          },
+          {
+            "expression": "0.470320948630005*Max(0, Abs(A) - 2.22246835946166)**2",
+            "fitness": 0.15379237542684382
+          },
+          {
+            "expression": "0.195995030528623*Max(0, Abs(A) - 1.93844329892131)**3",
+            "fitness": 0.2239835132804253
+          },
+          {
+            "expression": "0.195995030528623*Max(0, Abs(A) - 1.93844329892131)**3",
+            "fitness": 0.2239835132804253
+          },
+          {
+            "expression": "0.195995030528623*Max(0, Abs(A) - 1.93844329892131)**3",
+            "fitness": 0.2239835132804253
+          },
+          {
+            "expression": "0.195995030528623*Max(0, Abs(A) - 1.93844329892131)**3",
+            "fitness": 0.2239835132804253
+          },
+          {
+            "expression": "0.195995030528623*Max(0, Abs(A) - 1.93844329892131)**3",
+            "fitness": 0.2239835132804253
+          },
+          {
+            "expression": "0.00322594369209292*Abs(A)**3.5733059860457",
+            "fitness": 0.2762312122253291
+          },
+          {
+            "expression": "0.00322594286902854*Abs(A)**3.57330576031859",
+            "fitness": 0.27623121222698593
+          },
+          {
+            "expression": "0.00322594286902854*Abs(A)**3.57330576031859",
+            "fitness": 0.27623121222698593
+          },
+          {
+            "expression": "0.00322594286902854*Abs(A)**3.57330576031859",
+            "fitness": 0.27623121222698593
+          },
+          {
+            "expression": "0.00322594286902854*Abs(A)**3.57330576031859",
+            "fitness": 0.27623121222698593
+          },
+          {
+            "expression": "0.00322595945233314*Abs(A)**3.5733018012834",
+            "fitness": 0.27623121225461506
+          },
+          {
+            "expression": "0.00322595945233314*Abs(A)**3.5733018012834",
+            "fitness": 0.27623121225461506
+          },
+          {
+            "expression": "0.00322601952372518*Abs(A)**3.57328598585936",
+            "fitness": 0.2762312123720427
+          },
+          {
+            "expression": "0.00322510171726514*Abs(A)**3.57295765797704",
+            "fitness": 0.27623125012438604
+          },
+          {
+            "expression": "log(cosh(0.975485233221184*A))",
+            "fitness": 0.3628457342080867
+          },
+          {
+            "expression": "log(cosh(0.975485223445061*A))",
+            "fitness": 0.36284573420810573
+          },
+          {
+            "expression": "log(cosh(0.975485223445061*A))",
+            "fitness": 0.36284573420810573
+          },
+          {
+            "expression": "cosh(0.206262149511056*A) - 1",
+            "fitness": 0.4049080826077771
+          },
+          {
+            "expression": "sinh(0.293925251730687*A)**2",
+            "fitness": 0.41046276381272717
+          },
+          {
+            "expression": "cosh(2.536969245548*A)**1.49845104739 + 0.470693013279325*Max(0, Abs(A) - 2.22289229326857)**2 + 0.47059163581795*Max(0, Abs(A) - 2.22243392832084)**2 - 1",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "log(cosh(0.975485223354478*A)) + 0.195995030528623*Max(0, Abs(A) - 1.93844329892131)**3",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "log(0.0560491313498878*exp(2.18837944679596*cosh(2.18861660578843*A)) + 0.5) + 2.61485667260259*cosh(2.05407432181478*A) - 2.61485667260259",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "1.0469986809831*exp(0.955111040885962*A**2) + 0.439307434652953*exp(2.27631021266459*A**2) - 1.48630611563605",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "0.582909300529669*exp(1.7155327579974*A**2) + cosh(2.11798107895693*A)**1.0 + 0.999010146516164*cosh(cosh(2.77191069246345*Abs(A)**2.65801559921466) - 1) - 2.58191944704583",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "log(cosh(0.975485224304388*A)) + cosh(0.571652758847851*A) + 0.195995030528623*Max(0, Abs(A) - 1.93844329892131)**3 - 1",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "0.00322594286902854*Abs(A)**3.57330576031859 + 0.195995030528623*Max(0, Abs(A) - 1.93844329892131)**3",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "0.0032259775504379*Abs(A)**3.57328598555969 + 0.195995030528623*Max(0, Abs(A) - 1.93844329892131)**3",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "cosh(0.460349714821689*A) + 0.195995030528623*Max(0, Abs(A) - 1.93844329892131)**3 - 1",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "0.515389463118845*Abs(A)**1.33265168728978 + 2.54213577237828*Abs(A)**1.34300424631267",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "0.207625188361712*sqrt(9.57160349588741*A**2 + 1) + 0.000632645085077648*sqrt(67.9303648725635*A**2 + 1) + log(cosh(0.975485223445061*A)) + 0.00322594153246602*Abs(A)**3.57330576031094 - 0.208257833446789",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "1.43866471228247*(exp(cosh(0.286252376514193*A) - 1) - 1)**1.32802437534268 + cosh(0.93549843089872*A) + cosh(1.61171286579787*cosh(0.313498037813634*A) - 1.61171286579787) + 0.515389463118845*Abs(A)**1.33265168728978 - 2",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "sinh(0.139566472632499*A)**2 + cosh(0.460349847330204*A) + 2.38719261182358*Abs(A)**2.3574655442363 - 1",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "0.000632645085077648*sqrt(67.9303648725635*A**2 + 1) + 0.470693013279325*Max(0, Abs(A) - 2.22289229326857)**2 - 0.000632645085077648",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "cosh(0.460349709993064*A) + 0.633036518125591*cosh(1.89518400077367*sinh(2.43516787443668*A)**2) + 0.195995030528623*Max(0, Abs(A) - 1.93844329892131)**3 - 1.63303651812559",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "1.98481850801292*Abs(A)**2.04612255762944 + 0.470693013279325*Max(0, Abs(A) - 2.22289229326857)**2",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "cosh(0.460349714821689*A) + 0.195995030528623*Max(0, Abs(A) - 1.93844329892131)**3 - 1",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "cosh(2.05429601306729*A) - 1",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "1.0469986809831*exp(0.955111040885962*A**2) + log(0.137608950584624*exp(1.2901921271851*cosh(2.56437046817285*A)) + 0.5) + cosh(2.51213996394851*A) - 2.0469986809831",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "1.03077892623769*Abs(A)**1.33265168728978",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "1.6130614904285*exp(0.787362158760672*Abs(A)) + log(cosh(0.975485223354478*A)) - 1.27006357731749*Abs(A) + 0.00322597222968101*Abs(A)**3.57330180131986 - 1.6130614904285",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "0.470693013279325*Max(0, Abs(A) - 2.22289229326857)**2 + 0.195995030528623*Max(0, Abs(A) - 1.93844329892131)**3",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "Abs(sinh(0.531845009191292*A))**3.47602837938597",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "cosh(1.10208376793048*A) + 0.47059163581795*Max(0, Abs(A) - 2.22243392832084)**2 - 1",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "0.165394591344488*exp(cosh(0.863553534492279*A) - 1) + log(cosh(0.975485223354478*A)) - 0.165394591344488",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "(log(exp(cosh(1.47059461447246*A) - 1) + 1) - log(2))**1.02684228545515 + 0.122177389370764*exp(2.86091252758965*Abs(A)) + cosh(1.78771062802733*A) + cosh(exp(cosh(0.228919248135811*A) + 0.469314547663593*Max(0, Abs(A) - 1.1801502330532) - 1) - 1) - 0.349538823839018*Abs(A) - 2.12217738937076",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "log(cosh(0.975485223354478*A)*cosh(2.6258472476309*A)**2.74808577466795) + 0.470693013279325*Max(0, Abs(A) - 2.22289229326857)**2",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "0.165394591344488*exp(cosh(0.863553534492279*A) - 1) + 0.470693013279325*Max(0, Abs(A) - 2.22289229326857)**2 - 0.165394591344488",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "4.06819913962915*sqrt(0.64396613603243*A**2 + 1) + 0.851263341479028*exp(1.17472461372828*A**2) - 4.91946248110818",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "cosh(0.460349847330204*A) + cosh(0.660576621617007*A)**2 - 2",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "exp(cosh(log(exp(0.0786460590095237*Max(0, Abs(A) - 19.6939421678139)**3) + 1) - log(2)) - 1) + log(cosh(0.97548511067009*A)) - 1",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "0.399942118425996*exp(0.916435446279788*cosh(1.00527099607197*A)) + 0.47059163581795*Max(0, Abs(A) - 2.22243392832084)**2 - 1.0",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "1.0*Max(0, Abs(A) - 2.50002438529566) + 0.195995030528623*Max(0, Abs(A) - 1.93844329892131)**3",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "0.607583339469931*exp(1.28291260347509*Abs(A)) + log(cosh(0.975485233221184*A)) - 0.779476323867461*Abs(A) + 1.0*Max(0, Abs(A) - 2.50002438529566) - 0.607583339469931",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "cosh(0.460349714821689*A) + 0.00322602980840418*Abs(A)**3.57328598584065 - 1",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "0.13083322762642*exp(2.03383183837904*cosh(1.31091070704205*A)) + cosh(0.460349847330204*A) + 1.0*Max(0, Abs(A) - 2.50002438529566) - 2",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "0.582909300529669*exp(1.7155327579974*A**2) + exp(cosh(5.4679860862326*Abs(A)**1.73121303265585) - 1) + log(cosh(0.975485224304388*A)) + 0.999010146516164*cosh(cosh(2.77191069246345*Abs(A)**2.65801559921466) - 1) - 2.58191944704583",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "0.515389463118845*Abs(A)**1.33265168728978 + 0.195995030528623*Max(0, Abs(A) - 1.93844329892131)**3",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "0.6831895317415*exp(0.380982959017584*exp(2.62478931493061*A**2)) + 1.0*Max(0, Abs(A) - 2.50002438529566) - 1",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "0.335239541713765*exp(2.9829416747438*A**2) + log(cosh(2.85589998389738*A)) + cosh(0.107392443638181*Max(0, Abs(A) - 17.5843851097144)**3) - 1.33523954171376",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "sinh(1.81487236373167*A)**2 + 0.00322602980840418*Abs(A)**3.57328598584065",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "0.000632645085077648*sqrt(67.9303648725635*A**2 + 1) + 0.470693013279325*Max(0, Abs(A) - 2.22289229326857)**2 - 0.000632645085077648",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "0.515389463118845*Abs(A)**1.33265168728978 + 0.0245639680215539*Abs(A)**2.65393155256671",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "2.00879522682109*sqrt(0.49781082046003*A**2 + 1) + log(cosh(0.975485224304388*A)) - 2.00879522682109",
+            "fitness": 1000000.0
+          }
+        ],
+        [
+          {
+            "expression": "1.0*Max(0, Abs(A) - 2.50002438529566)",
+            "fitness": 0.07103111067774581
+          },
+          {
+            "expression": "1.0*Max(0, Abs(A) - 2.50002438529566)",
+            "fitness": 0.07103111067774581
+          },
+          {
+            "expression": "1.0*Max(0, Abs(A) - 2.50002438529566)",
+            "fitness": 0.07103111067774581
+          },
+          {
+            "expression": "1.0*Max(0, Abs(A) - 2.50002438529566)",
+            "fitness": 0.07103111067774581
+          },
+          {
+            "expression": "1.0*Max(0, Abs(A) - 2.50002438529566)",
+            "fitness": 0.07103111067774581
+          },
+          {
+            "expression": "0.470693013279325*Max(0, Abs(A) - 2.22289229326857)**2",
+            "fitness": 0.1937923703792975
+          },
+          {
+            "expression": "0.470693013279325*Max(0, Abs(A) - 2.22289229326857)**2",
+            "fitness": 0.1937923703792975
+          },
+          {
+            "expression": "0.470693013279325*Max(0, Abs(A) - 2.22289229326857)**2",
+            "fitness": 0.1937923703792975
+          },
+          {
+            "expression": "0.470693013279325*Max(0, Abs(A) - 2.22289229326857)**2",
+            "fitness": 0.1937923703792975
+          },
+          {
+            "expression": "0.470693013279325*Max(0, Abs(A) - 2.22289229326857)**2",
+            "fitness": 0.1937923703792975
+          },
+          {
+            "expression": "0.470693013279325*Max(0, Abs(A) - 2.22289229326857)**2",
+            "fitness": 0.1937923703792975
+          },
+          {
+            "expression": "0.470693013279325*Max(0, Abs(A) - 2.22289229326857)**2",
+            "fitness": 0.1937923703792975
+          },
+          {
+            "expression": "0.470693013279325*Max(0, Abs(A) - 2.22289229326857)**2",
+            "fitness": 0.1937923703792975
+          },
+          {
+            "expression": "0.470693013279325*Max(0, Abs(A) - 2.22289229326857)**2",
+            "fitness": 0.1937923703792975
+          },
+          {
+            "expression": "0.470693013279325*Max(0, Abs(A) - 2.22289229326857)**2",
+            "fitness": 0.1937923703792975
+          },
+          {
+            "expression": "0.470693013279325*Max(0, Abs(A) - 2.22289229326857)**2",
+            "fitness": 0.1937923703792975
+          },
+          {
+            "expression": "0.470693013279325*Max(0, Abs(A) - 2.22289229326857)**2",
+            "fitness": 0.1937923703792975
+          },
+          {
+            "expression": "0.470693013279325*Max(0, Abs(A) - 2.22289229326857)**2",
+            "fitness": 0.1937923703792975
+          },
+          {
+            "expression": "0.470693013279325*Max(0, Abs(A) - 2.22289229326857)**2",
+            "fitness": 0.1937923703792975
+          },
+          {
+            "expression": "0.470693013279325*Max(0, Abs(A) - 2.22289229326857)**2",
+            "fitness": 0.1937923703792975
+          },
+          {
+            "expression": "0.470693013279325*Max(0, Abs(A) - 2.22289229326857)**2",
+            "fitness": 0.1937923703792975
+          },
+          {
+            "expression": "0.470798352475246*Max(0, Abs(A) - 2.22284311508928)**2",
+            "fitness": 0.1937923704271061
+          },
+          {
+            "expression": "0.1959133593924*Max(0, Abs(A) - 1.9382616828666)**3",
+            "fitness": 0.26398350474040644
+          },
+          {
+            "expression": "0.195995030528623*Max(0, Abs(A) - 1.93844329892131)**3",
+            "fitness": 0.2639835132804253
+          },
+          {
+            "expression": "0.195995030528623*Max(0, Abs(A) - 1.93844329892131)**3",
+            "fitness": 0.2639835132804253
+          },
+          {
+            "expression": "0.195995030528623*Max(0, Abs(A) - 1.93844329892131)**3",
+            "fitness": 0.2639835132804253
+          },
+          {
+            "expression": "0.195995030528623*Max(0, Abs(A) - 1.93844329892131)**3",
+            "fitness": 0.2639835132804253
+          },
+          {
+            "expression": "0.195995030528623*Max(0, Abs(A) - 1.93844329892131)**3",
+            "fitness": 0.2639835132804253
+          },
+          {
+            "expression": "0.00322594369209292*Abs(A)**3.5733059860457",
+            "fitness": 0.3002312122253291
+          },
+          {
+            "expression": "0.00322594286902854*Abs(A)**3.57330576031859",
+            "fitness": 0.3002312122269859
+          },
+          {
+            "expression": "0.00322594286902854*Abs(A)**3.57330576031859",
+            "fitness": 0.3002312122269859
+          },
+          {
+            "expression": "0.00322595945233314*Abs(A)**3.5733018012834",
+            "fitness": 0.300231212254615
+          },
+          {
+            "expression": "0.00322595945233314*Abs(A)**3.5733018012834",
+            "fitness": 0.300231212254615
+          },
+          {
+            "expression": "0.00322601952371643*Abs(A)**3.57328598585936",
+            "fitness": 0.30023121237204264
+          },
+          {
+            "expression": "0.00322602980840418*Abs(A)**3.57328598584065",
+            "fitness": 0.30023121237220185
+          },
+          {
+            "expression": "0.534255134800834*sqrt(1.87176488321968*A**2 + 1) + 0.470693013279325*Max(0, Abs(A) - 2.22289229326857)**2 - 0.534255134800834",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "0.00322594369209292*Abs(A)**3.5733059860457 + 0.246475014154247*Max(0, Abs(A) - 19.7394090012864)**2",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "0.941386026558651*Max(0, Abs(A) - 2.22289229326857)**2",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "0.515389463118845*Abs(A)**1.33265168728978 + 0.00322594286902854*Abs(A)**3.57330576031859",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "0.000632645085077648*sqrt(67.9303648725635*A**2 + 1) + 0.470693013279325*Max(0, Abs(A) - 2.22289229326857)**2 - 0.000632645085077648",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "cosh(cosh(0.00206767957741883*exp(6.18132827756196*exp(0.161777526624815*A**2)) - 1) - 1) - 1",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "0.00416439823700142*Max(0, Abs(A) - 18.7714809626285)**15.0064011504666 + 0.195995030528623*Max(0, Abs(A) - 1.93844329892131)**3",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "1.6130614904285*exp(0.787362158760672*Abs(A)) + log(cosh(0.975485223354478*A)) - 1.27006357731749*Abs(A) + 0.00322597222968101*Abs(A)**3.57330180131986 - 1.6130614904285",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "0.470693013279325*Max(0, Abs(A) - 2.22289229326857)**2 + 0.195995030528623*Max(0, Abs(A) - 1.93844329892131)**3",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "0.0555249478591547*Max(0, Abs(A) - 3.00714415623348)",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "2.12160947949699*sqrt(0.471340277116922*A**2 + 1) + 0.00322595945233314*Abs(A)**3.5733018012834 + 0.470693013279325*Max(0, Abs(A) - 2.22289229326857)**2 - 2.12160947949699",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "0.941386026558651*Max(0, Abs(A) - 2.22289229326857)**2",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "1.43866471228247*(exp(cosh(0.286252376514193*A) - 1) - 1)**1.32802437534268 + cosh(0.93549843089872*A) + cosh(1.61171286579787*cosh(0.313498037813634*A) - 1.61171286579787) + 0.195995030528623*Max(0, Abs(A) - 1.93844329892131)**3 - 2",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "sinh(0.293925251730687*A)**2 + 0.0937436225784217*Max(0, Abs(A) - 14.7111459387146)**3",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "sinh(1.74978228086575*A)**2 + 0.00322594286902854*Abs(A)**3.57330576031859 + 0.195995030528623*Max(0, Abs(A) - 1.93844329892131)**3",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "1.0*Max(0, Abs(A) - 2.50002438529566) + 0.470693013279325*Max(0, Abs(A) - 2.22289229326857)**2",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "1.0469986809831*exp(0.955111040885962*A**2) + 0.195995030528623*Max(0, Abs(A) - 1.93844329892131)**3 - 1.0469986809831",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "0.165394591344488*exp(cosh(0.863553534492279*A) - 1) + log(cosh(2.51049552225525*A)) + 0.470693013279325*Max(0, Abs(A) - 2.22289229326857)**2 - 0.165394591344488",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "7.9205818282853*exp(0.35532147597852*Abs(A)) - 2.81435282583497*Abs(A) + 0.470693013279325*Max(0, Abs(A) - 2.22289229326857)**2 - 7.9205818282853",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "0.00322594369209292*Abs(A)**3.5733059860457 + 0.470693013279325*Max(0, Abs(A) - 2.22289229326857)**2 + 0.47059163581795*Max(0, Abs(A) - 2.22243392832084)**2",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "0.582909300529669*exp(1.7155327579974*A**2) + exp(cosh(5.4679860862326*Abs(A)**1.73121303265585) - 1) + 0.999010146516164*cosh(cosh(2.77191069246345*Abs(A)**2.65801559921466) - 1) + 0.470693013279325*Max(0, Abs(A) - 2.22289229326857)**2 - 2.58191944704583",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "cosh(0.206262149511056*A) + 0.00322601952372518*Abs(A)**3.57328598585936 - 1",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "1.38249515057503*log(cosh(1.44926667664704*A))**1.62054524644546 + 1.0*Max(0, Abs(A) - 2.50002438529566)",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "0.00322595945233314*Abs(A)**3.5733018012834 + 0.195995030528623*Max(0, Abs(A) - 1.93844329892131)**3",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "0.515389463118845*Abs(A)**1.33265168728978 + 2.54213577237828*Abs(A)**1.34300424631267 + 0.470693013279325*Max(0, Abs(A) - 2.22289229326857)**2",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "1.80737227910397*cosh(log(exp(sinh(2.94609697334428*A)**2) + 1) - log(2)) + 0.00322601952372518*Abs(A)**3.57328598585936 - 1.80737227910397",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "0.585775065660897*cosh(0.213655552636899*A) + 2.27836250960556*Abs(A)**1.87776503960754 + 1.0*Max(0, Abs(A) - 2.50002438529566) + 0.470693013279326*Max(0, Abs(A) - 2.22289229326857)**2 - 0.585775065660897",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "0.00322510171726514*Abs(A)**3.57295765797704 + 0.470693013279325*Max(0, Abs(A) - 2.22289229326857)**2",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "0.000632645085077648*sqrt(67.9303648725635*A**2 + 1) + 0.470693013279325*Max(0, Abs(A) - 2.22289229326857)**2 - 0.000632645085077648",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "log(0.397053675777788*exp(0.230536623403667*cosh(5.41130588261285*A)) + 0.5) + 0.470693013279325*Max(0, Abs(A) - 2.22289229326857)**2",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "cosh(0.460349714821689*A) + Abs(sinh(0.531845009191292*A))**3.47602837938597 - 1",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "0.00322594286902854*Abs(A)**3.57330576031859 + 0.195995030528623*Max(0, Abs(A) - 1.93844329892131)**3",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "0.95658583589905*exp(1.04538449396979*A**2) - 0.95658583589905",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "cosh(0.460349847330204*A) + 0.356738331401994*cosh(2.53016528511957*A) + 0.00322594286902854*Abs(A)**3.57330576031859 - 1.35673833140199",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "0.869724756345766*exp(0.139578489406053*exp(2.14743205415953*Abs(A)) - 0.299735322221725*Abs(A)) + log(cosh(0.975485233221184*A)) - 1",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "log(exp(1.49215277585709*Abs(A)**1.92559672537683)/4 + 3/4)**1.64721543717136 + 0.470320948630005*Max(0, Abs(A) - 2.22246835946166)**2",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "0.000632645085077648*sqrt(67.9303648725635*A**2 + 1) + 48.7319301743547*Abs(A)**4.52636557017293 + 0.195995030528623*Max(0, Abs(A) - 1.93844329892131)**3 - 0.000632645085077648",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "0.411012767334179*exp(1.55981231082189*Abs(A)) - 0.641102774392826*Abs(A) + 1.0*Max(0, Abs(A) - 2.50002438529566) + 0.195995030528623*Max(0, Abs(A) - 1.93844329892131)**3 - 0.411012767334179",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "cosh(2.51213996394851*A) - 1",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "cosh(0.0739642408830116*Max(0, Abs(A) - 23.4854005384314)) - 1",
+            "fitness": 1000000.0
+          }
+        ],
+        [
+          {
+            "expression": "1.0*Max(0, Abs(A) - 2.50002438529566)",
+            "fitness": 0.10303111067774581
+          },
+          {
+            "expression": "1.0*Max(0, Abs(A) - 2.50002438529566)",
+            "fitness": 0.10303111067774581
+          },
+          {
+            "expression": "1.0*Max(0, Abs(A) - 2.50002438529566)",
+            "fitness": 0.10303111067774581
+          },
+          {
+            "expression": "1.0*Max(0, Abs(A) - 2.50002438529566)",
+            "fitness": 0.10303111067774581
+          },
+          {
+            "expression": "1.0*Max(0, Abs(A) - 2.50002438529566)",
+            "fitness": 0.10303111067774581
+          },
+          {
+            "expression": "1.0*Max(0, Abs(A) - 2.50002438529566)",
+            "fitness": 0.10303111067774581
+          },
+          {
+            "expression": "1.0*Max(0, Abs(A) - 2.50002438529566)",
+            "fitness": 0.10303111067774581
+          },
+          {
+            "expression": "1.0*Max(0, Abs(A) - 2.50002438529566)",
+            "fitness": 0.10303111067774581
+          },
+          {
+            "expression": "1.0*Max(0, Abs(A) - 2.50002438529566)",
+            "fitness": 0.10303111067774581
+          },
+          {
+            "expression": "1.0*Max(0, Abs(A) - 2.50002438529566)",
+            "fitness": 0.10303111067774581
+          },
+          {
+            "expression": "1.0*Max(0, Abs(A) - 2.50002438529566)",
+            "fitness": 0.10303111067774581
+          },
+          {
+            "expression": "0.470693013279325*Max(0, Abs(A) - 2.22289229326857)**2",
+            "fitness": 0.2337923703792975
+          },
+          {
+            "expression": "0.470693013279325*Max(0, Abs(A) - 2.22289229326857)**2",
+            "fitness": 0.2337923703792975
+          },
+          {
+            "expression": "0.470693013279325*Max(0, Abs(A) - 2.22289229326857)**2",
+            "fitness": 0.2337923703792975
+          },
+          {
+            "expression": "0.470693013279325*Max(0, Abs(A) - 2.22289229326857)**2",
+            "fitness": 0.2337923703792975
+          },
+          {
+            "expression": "0.470693013279325*Max(0, Abs(A) - 2.22289229326857)**2",
+            "fitness": 0.2337923703792975
+          },
+          {
+            "expression": "0.470693013279325*Max(0, Abs(A) - 2.22289229326857)**2",
+            "fitness": 0.2337923703792975
+          },
+          {
+            "expression": "0.470693013279325*Max(0, Abs(A) - 2.22289229326857)**2",
+            "fitness": 0.2337923703792975
+          },
+          {
+            "expression": "0.470693013279325*Max(0, Abs(A) - 2.22289229326857)**2",
+            "fitness": 0.2337923703792975
+          },
+          {
+            "expression": "0.470693013279325*Max(0, Abs(A) - 2.22289229326857)**2",
+            "fitness": 0.2337923703792975
+          },
+          {
+            "expression": "0.470693013279325*Max(0, Abs(A) - 2.22289229326857)**2",
+            "fitness": 0.2337923703792975
+          },
+          {
+            "expression": "0.470693013279325*Max(0, Abs(A) - 2.22289229326857)**2",
+            "fitness": 0.2337923703792975
+          },
+          {
+            "expression": "0.470693013279325*Max(0, Abs(A) - 2.22289229326857)**2",
+            "fitness": 0.2337923703792975
+          },
+          {
+            "expression": "0.470693013279325*Max(0, Abs(A) - 2.22289229326857)**2",
+            "fitness": 0.2337923703792975
+          },
+          {
+            "expression": "0.470693013279325*Max(0, Abs(A) - 2.22289229326857)**2",
+            "fitness": 0.2337923703792975
+          },
+          {
+            "expression": "0.470693013279325*Max(0, Abs(A) - 2.22289229326857)**2",
+            "fitness": 0.2337923703792975
+          },
+          {
+            "expression": "0.470693013279325*Max(0, Abs(A) - 2.22289229326857)**2",
+            "fitness": 0.2337923703792975
+          },
+          {
+            "expression": "0.470693013279325*Max(0, Abs(A) - 2.22289229326857)**2",
+            "fitness": 0.2337923703792975
+          },
+          {
+            "expression": "0.470693013279325*Max(0, Abs(A) - 2.22289229326857)**2",
+            "fitness": 0.2337923703792975
+          },
+          {
+            "expression": "0.470693013279325*Max(0, Abs(A) - 2.22289229326857)**2",
+            "fitness": 0.2337923703792975
+          },
+          {
+            "expression": "0.470693013279325*Max(0, Abs(A) - 2.22289229326857)**2",
+            "fitness": 0.2337923703792975
+          },
+          {
+            "expression": "0.470693013279325*Max(0, Abs(A) - 2.22289229326857)**2",
+            "fitness": 0.2337923703792975
+          },
+          {
+            "expression": "0.470798352475246*Max(0, Abs(A) - 2.22284311508928)**2",
+            "fitness": 0.2337923704271061
+          },
+          {
+            "expression": "0.00322594286902854*Abs(A)**3.57330576031859",
+            "fitness": 0.3242312122269859
+          },
+          {
+            "expression": "0.00322594286902854*Abs(A)**3.57330576031859",
+            "fitness": 0.3242312122269859
+          },
+          {
+            "expression": "0.00322594286902854*Abs(A)**3.57330576031859",
+            "fitness": 0.3242312122269859
+          },
+          {
+            "expression": "0.00322595945233314*Abs(A)**3.5733018012834",
+            "fitness": 0.32423121225461504
+          },
+          {
+            "expression": "0.00322601952369464*Abs(A)**3.57328598585936",
+            "fitness": 0.32423121237204267
+          },
+          {
+            "expression": "25.0*cosh(0.105134596386679*A) - 25.0",
+            "fitness": 0.41608461918569123
+          },
+          {
+            "expression": "sinh(0.13956647206485*A)**2",
+            "fitness": 0.44515150984250407
+          },
+          {
+            "expression": "1.3267344621665*Abs(A)**1.04201101303992",
+            "fitness": 0.5607341589245685
+          },
+          {
+            "expression": "1.0*exp(sinh(1.41664530416663*A)**2) + 1.0*Max(0, Abs(A) - 2.50002438529566) - 1.0",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "0.515389463118845*Abs(A)**1.33265168728978 + 0.00322594286902854*Abs(A)**3.57330576031859",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "0.00322594369209292*Abs(A)**3.5733059860457 + 0.470693013279325*Max(0, Abs(A) - 2.22289229326857)**2",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "0.0699217376778042*cosh(-0.633810578454931*exp(1.8443728020826*Abs(A)) + 1.16898299257452*Abs(A) + 0.633810578454931) + 1.0*Max(0, Abs(A) - 2.50002438529566) - 0.0699217376778042",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "Abs(sinh(0.531845009191292*A))**3.47602837938597 + 0.470693013279325*Max(0, Abs(A) - 2.22289229326857)**2",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "0.438892139387345*exp(2.27846413789938*A**2) + 1.41761223682743*log(cosh(2.70238207269369*A)) + 0.00322594369209292*Abs(A)**3.5733059860457 + 0.470693013279325*Max(0, Abs(A) - 2.22289229326857)**2 - 0.438892139387345",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "0.022333592507226*cosh(1.23266011409847*sqrt(0.806186617564205*A**2 + 1) - 1.23266011409847) - 0.022333592507226",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "0.941386026558651*Max(0, Abs(A) - 2.22289229326857)**2",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "1.43866471228247*(exp(cosh(0.286252376514193*A) - 1) - 1)**1.32802437534268 + log((exp(cosh(0.410165558774403*A) - 1) + 1)*exp((1.45138236956993*exp(0.830059220862907*Abs(A)) - 1.20473331885938*Abs(A) - 1.45138236956993)**1.77795448253704)/2 + 1) + cosh(0.93549843089872*A) + cosh(1.61171286579787*cosh(0.313498037813634*A) - 1.61171286579787) + 0.470693013279325*Max(0, Abs(A) - 2.22289229326857)**2",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "0.470693013279325*Max(0, Abs(A) - 2.22289229326857)**2 + 0.470798352475246*Max(0, Abs(A) - 2.22284311508928)**2",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "cosh(2.18436636693464*A) + 0.470693013279325*Max(0, Abs(A) - 2.22289229326857)**2 + 0.195995030528623*Max(0, Abs(A) - 1.93844329892131)**3 - 1",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "log(exp(1.49215277585709*Abs(A)**1.92559672537683)/4 + 3/4)**1.64721543717136",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "0.588065507749032*exp(1.70049082427526*A**2) + 0.195995030528623*Max(0, Abs(A) - 1.93844329892131)**3 - 0.588065507749032",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "exp(0.433801557669571*exp(0.142020909280745*sqrt(7.04121671283777*A**2 + 1)) - 1/2) + 0.00322594369209292*Abs(A)**3.5733059860457 - 1",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "0.470693013279325*Max(0, Abs(A) - 2.22289229326857)**2 + 0.470320948630005*Max(0, Abs(A) - 2.22246835946166)**2",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "0.941386026558651*Max(0, Abs(A) - 2.22289229326857)**2",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "1.0*Max(0, Abs(A) - 2.50002438529566) + 0.470693013279325*Max(0, Abs(A) - 2.22289229326857)**2",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "log(0.429425043948529*exp(0.152160891556374*exp(2.56358946307655*Abs(A)) - 0.390078058286253*Abs(A)) + 1/2) + 0.00322594286902854*Abs(A)**3.57330576031859",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "cosh(0.206262149511056*A) + 0.470693013279325*Max(0, Abs(A) - 2.22289229326857)**2 - 1",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "log(0.00511548163510372*exp(4.5823365421409*exp(0.467150167568876*Abs(A)) - 2.1406392835181*Abs(A)) + 1/2) + 1.0*Max(0, Abs(A) - 2.50002438529566) + 0.470693013279325*Max(0, Abs(A) - 2.22289229326857)**2",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "0.00322594286902854*Abs(A)**3.57330576031859 + 0.303820409228243*Max(0, Abs(A) - 22.7114147113083)**2 + 0.470693013279325*Max(0, Abs(A) - 2.22289229326857)**2",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "exp((log(exp(cosh(0.6492403310286*A) - 1) + 1) - log(2))**1.56468165042681) + 1.0*Max(0, Abs(A) - 2.50002438529566) + 0.470693013279325*Max(0, Abs(A) - 2.22289229326857)**2 - 1",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "log(0.186591900815063*exp(0.98568421494309*exp(1.01452370327117*A**2)) + 1/2) + 1.0*Max(0, Abs(A) - 2.50002438529566)",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "sinh(0.487413102621025*A)**2 + 0.470693013279325*Max(0, Abs(A) - 2.22289229326857)**2",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "1.34643636090813*exp(0.742701273549632*A**2) + 7.9205818282853*exp(0.35532147597852*Abs(A)) - 2.81435282583497*Abs(A) - 9.26701818919343",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "1.0*Max(0, Abs(A) - 2.50002438529566) + 0.470693013279325*Max(0, Abs(A) - 2.22289229326857)**2",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "0.825581319134227*exp(0.191667511528485*exp(2.28415592863541*Abs(A)) - 0.437798482784586*Abs(A)) + 0.470693013279325*Max(0, Abs(A) - 2.22289229326857)**2 - 1",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "0.470693013279325*Max(0, Abs(A) - 2.22289229326857)**2 + 0.195995030528623*Max(0, Abs(A) - 1.93844329892131)**3",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "sinh(0.447576424963958*A)**2 + 2.0*Max(0, Abs(A) - 2.50002438529566)",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "cosh(2.71500547381375*A) + 0.00322595945233314*Abs(A)**3.5733018012834 - 1",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "0.00322594286902854*Abs(A)**3.57330576031859 + 0.195995030528623*Max(0, Abs(A) - 1.93844329892131)**3",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "0.0555249478591547*Max(0, Abs(A) - 3.00714415623348)",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "exp(0.458824659821307*Abs(A)**2.82378504014427 + 0.0361530525619368*Max(0, Abs(A) - 19.0414093314112)) + 0.00322595945233314*Abs(A)**3.5733018012834 - 1",
+            "fitness": 1000000.0
+          },
+          {
+            "expression": "0.00322594286902854*Abs(A)**3.57330576031859 + 0.470320948630005*Max(0, Abs(A) - 2.22246835946166)**2",
+            "fitness": 1000000.0
+          }
+        ]
+      ]
+    }
+  },
+  "elapsed_sec": 78667.19615387917,
+  "trial_number": 1
+}
