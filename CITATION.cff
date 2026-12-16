@@ -11,6 +11,7 @@ authors:
     affiliation: "Sapienza University of Rome"
 license: MIT
 repository-code: "https://github.com/icarus0696/GEARS"
+doi: "10.5281/zenodo.25295594"
 preferred-citation:
   type: article
   title: "Discovering Thermodynamically Admissible Dissipation Potentials via Grammar-Based Symbolic Regression"

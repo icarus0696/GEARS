@@ -1,5 +1,7 @@
 # GEARS
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25295594.svg)](https://doi.org/10.5281/zenodo.25295594)
+
 **G**rammar-based **E**volutionary **A**dmissible **R**egression for **S**ymbolic potentials
 
 *Symbolic regression of dissipation potentials that are thermodynamically
@@ -200,8 +202,23 @@ If you use GEARS or its data, please cite:
 }
 ```
 
-GitHub's "Cite this repository" button reads the same information from
-`CITATION.cff`.
+To cite the code, use its Zenodo DOI, which resolves to the latest version and
+lists every release:
+
+```bibtex
+@software{califano_ciambella_gears_code,
+  author    = {Califano, Federico and Ciambella, Jacopo},
+  title     = {{GEARS}: Grammar-based Evolutionary Admissible Regression for
+               Symbolic potentials},
+  publisher = {Zenodo},
+  doi       = {10.5281/zenodo.25295594},
+  url       = {https://doi.org/10.5281/zenodo.25295594}
+}
+```
+
+The version that accompanies the published paper will be the release labelled
+`paper-version`. GitHub's "Cite this repository" button reads the same
+information from `CITATION.cff`.
 
 ## License
 
